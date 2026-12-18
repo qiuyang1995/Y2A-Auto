@@ -111,7 +111,7 @@
     "비비": "吕柯薇",
     "서진": "杨书赈",
     "서희": "崔栖喜",
-    "혜린": "赵暳潾",
+    "혜린": "赵暳潾（HITGS）/ 徐慧潾（EXID）",
     "이유": "李晏",
     "류인 LIUYIN": "LIUYIN",
     "볼빨간사춘기": "脸红的思春期",
@@ -253,7 +253,7 @@
     "캔디샵": "Candy Shop",
     "채연": "金采嬿（tripleS）/ 李彩演（IZ*ONE/SOLO）/ 蔡妍（SOLO）",
     "배기성": "裴起成",
-    "메이": "MEI（寺田萌衣）",
+    "메이": "MEI（寺田萌衣，SAY MY NAME）/ MAY（李睿彬，RESCENE）",
     "SAY MY NAME": "SAY MY NAME",
     "유빈": "孔裕彬",
     "우연": "宇妍",
@@ -605,7 +605,50 @@
     "RESCENE Woni": "Woni",
     "키라스 하린": "Harin",
     "KIIRAS 하린": "Harin",
-    "KIIRAS Harin": "Harin"
+    "KIIRAS Harin": "Harin",
+    "예음": "Yeeum（郑睿音）",
+    "박지현": "朴智贤",
+    "이현 Yihyun": "Yihyun（曹彝晛）",
+    "Chaeyoung": "李彩煐（fromis_9）/ 孙彩瑛（TWICE）",
+    "욘서": "Yonseo",
+    "이찬원": "李灿元",
+    "채원 CHAEWON": "朴彩媛",
+    "조혜린 HYERIN": "赵暳潾",
+    "정예음": "郑睿音",
+    "오드유스 예음": "Yeeum（郑睿音）",
+    "ODD YOUTH 예음": "Yeeum（郑睿音）",
+    "ODD YOUTH Yeeum": "Yeeum（郑睿音）",
+    "ODD YOUTH Ye Eum": "Yeeum（郑睿音）",
+    "이현": "Yihyun（曹彝晛，Baby DONT Cry）/ 李贤（8eight）",
+    "조이현": "曹彝晛（Baby DONT Cry）/ 赵怡贤（演员）",
+    "Baby DONT Cry 이현": "Yihyun（曹彝晛）",
+    "Baby DONT Cry Yihyun": "Yihyun（曹彝晛）",
+    "베이비돈크라이 이현": "Yihyun（曹彝晛）",
+    "베이비돈크라이 조이현": "曹彝晛",
+    "에이트 이현": "李贤",
+    "디바엑스 박채원": "朴彩媛",
+    "DIVA-X 채원": "朴彩媛",
+    "조혜린": "赵暳潾",
+    "HITGS 조혜린": "赵暳潾",
+    "HITGS 혜린": "赵暳潾",
+    "HITGS HYERIN": "赵暳潾",
+    "힛지스 조혜린": "赵暳潾",
+    "힛지스 혜린": "赵暳潾",
+    "서혜린": "徐慧潾",
+    "EXID 혜린": "徐慧潾",
+    "EXID 서혜린": "徐慧潾",
+    "이엑스아이디 혜린": "徐慧潾",
+    "리센느 메이": "MAY（李睿彬）",
+    "RESCENE 메이": "MAY（李睿彬）",
+    "RESCENE MAY": "MAY（李睿彬）",
+    "RESCENE May": "MAY（李睿彬）",
+    "리센느 MAY": "MAY（李睿彬）",
+    "이예빈": "李睿彬",
+    "세이마이네임 메이": "MEI（寺田萌衣）",
+    "SAY MY NAME 메이": "MEI（寺田萌衣）",
+    "SAY MY NAME MEI": "MEI（寺田萌衣）",
+    "세이마이네임 MEI": "MEI（寺田萌衣）",
+    "테라다 메이": "寺田萌衣"
   },
   "records": {
     "장원영": {
@@ -739,28 +782,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "fromis_9 成员 李娜炅（Lee Na-gyung）官方汉字正名",
       "first_seen": "2026-09-12 04:22:06",
-      "last_seen": "2026-12-11 19:26:57",
-      "occurrences": 22,
+      "last_seen": "2026-12-14 19:16:53",
+      "occurrences": 23,
       "sample_titles": [
+        "261002 프로미스나인 fromis_9 이나경   : WE GO 직캠 @ 명지전문대 축제 | Plumia2",
         "[4K 60p] 261025 프로미스나인 (fromis_9) - Teacher 이나경 직캠 (fancam)",
         "261122 프로미스나인 이나경 'Rewind & Attitude' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong",
         "261122 fromis_9 Nagyung Fancam 'Vitamin ME + WE GO + DM' / 프로미스나인 나경 직캠",
-        "261122 fromis_9 Nagyung Fancam 'LIKE YOU BETTER + Supersonic + Rewind' / 프로미스나인 나경 직캠",
-        "【4K】261025 TAIPEI  fromis_9 (프로미스나인) [TOMORROW GLOW. ] 콘서트 백지헌 - Teacher  직캠 fancam baek jiheon"
+        "261122 fromis_9 Nagyung Fancam 'LIKE YOU BETTER + Supersonic + Rewind' / 프로미스나인 나경 직캠"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=xoGQZF50BNU",
         "https://www.youtube.com/watch?v=hmZokCgV3K4",
         "https://www.youtube.com/watch?v=jmTMXmcUEG4",
         "https://www.youtube.com/watch?v=xGt4LnU8rNI",
-        "https://www.youtube.com/watch?v=f9bld0F6_lo",
-        "https://www.youtube.com/watch?v=ey3clVaQ7j4"
+        "https://www.youtube.com/watch?v=f9bld0F6_lo"
       ],
       "task_ids": [
+        "308727b9-173d-4257-b5ca-e7179c97f498_edit",
         "9acd8e52-012a-42b4-9f91-73416b679fad_edit",
         "1418224b-434c-4255-ac45-7148020b90b8_edit",
         "14adbfb2-fbeb-4657-b8e8-135da64a8e6b_edit",
-        "a4e059f8-f6c3-4be8-bdad-8f410c224470_edit",
-        "a4dc8f37-ac3b-4587-be62-e68e9737999f_edit"
+        "a4e059f8-f6c3-4be8-bdad-8f410c224470_edit"
       ]
     },
     "프로미스나인": {
@@ -770,28 +813,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "女团 fromis_9 官方英文名称",
       "first_seen": "2026-09-12 04:22:06",
-      "last_seen": "2026-12-11 19:26:57",
-      "occurrences": 98,
+      "last_seen": "2026-12-16 12:23:20",
+      "occurrences": 100,
       "sample_titles": [
+        "[8K] 261122 프로미스나인 이채영 WE GO + DM 직캠 [fromis_9 Chaeyoung FANCAM] (Tomorrow Glow In Hong Kong)",
+        "261002 프로미스나인 fromis_9 이나경   : WE GO 직캠 @ 명지전문대 축제 | Plumia2",
         "[4K 60p] 261025 프로미스나인 (fromis_9) - Teacher 이나경 직캠 (fancam)",
         "261008 fromis_9 (프로미스나인) 'WE GO' (지헌 직캠) 호서대학교 아산캠퍼스 축제",
-        "261122 프로미스나인 이나경 'Rewind & Attitude' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong",
-        "[4K Auto Tracking] 송하영 프로미스나인  'LIKE YOU BETTER' 251016 남원국제드론제전 fromis_9 Song Hayoung Fancam 直拍",
-        "[8K] fromis_9(프로미스나인) - Vitamin ME 이채영 fancam (261122 Tomorrow Glow in Hong Kong)"
+        "261122 프로미스나인 이나경 'Rewind & Attitude' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=RZt1H1U2C0A",
+        "https://www.youtube.com/watch?v=xoGQZF50BNU",
         "https://www.youtube.com/watch?v=hmZokCgV3K4",
         "https://www.youtube.com/watch?v=x4c1cKjSHMI",
-        "https://www.youtube.com/watch?v=jmTMXmcUEG4",
-        "https://www.youtube.com/watch?v=OSZ-13MPFb8",
-        "https://www.youtube.com/watch?v=rRacIIohEOQ"
+        "https://www.youtube.com/watch?v=jmTMXmcUEG4"
       ],
       "task_ids": [
+        "2296321f-0e72-4617-ae18-e0b92931c3bb_edit",
+        "308727b9-173d-4257-b5ca-e7179c97f498_edit",
         "9acd8e52-012a-42b4-9f91-73416b679fad_edit",
         "50d17353-3a98-4fce-ab86-5e22cf0f8890_edit",
-        "1418224b-434c-4255-ac45-7148020b90b8_edit",
-        "5b74c7ab-37b4-491f-b7ea-ef9e8f31904f_edit",
-        "b65639f1-52e0-4bd1-8d23-7c62a3f8b360_edit"
+        "1418224b-434c-4255-ac45-7148020b90b8_edit"
       ]
     },
     "fromis_9": {
@@ -1130,28 +1173,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "Modhaus 女团 tripleS 官方英文名称",
       "first_seen": "2026-09-14 09:07:45",
-      "last_seen": "2026-12-11 22:06:18",
-      "occurrences": 67,
+      "last_seen": "2026-12-16 00:06:49",
+      "occurrences": 68,
       "sample_titles": [
+        "261010 트리플에스 김수민 Baby Flower, Bionic Power 직캠 4K60p tripleS fancam",
         "261003 트리플에스 김수민 직캠 Rising, 깨어, Girls Never Die 4K60p 부여 백제 문화제 tripleS fancam",
         "트리플에스 정하연 ( Baby Flower + Rising + Love2Love ) 안양 춤 축제 직캠 tripleS Fancam 260920",
         "260930 트리플에스 김수민 깨어, Girls Never Die 직캠 충남대학교 축제  tripleS SooMin fancam",
-        "261003 tripleS(트리플에스) '깨어' (김수민 생일기념 직캠) 부여 백제문화제",
-        "261107 트리플에스 유연 tripleS YooYeon - Baby Flower 직캠｜KGMA 2026"
+        "261003 tripleS(트리플에스) '깨어' (김수민 생일기념 직캠) 부여 백제문화제"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=iepwNlkqaPM",
         "https://www.youtube.com/watch?v=Uvddj-PzQXI",
         "https://www.youtube.com/watch?v=jidwabflIeg",
         "https://www.youtube.com/watch?v=_RNz-W1sO44",
-        "https://www.youtube.com/watch?v=QNpNlSrMaGk",
-        "https://www.youtube.com/watch?v=k9gcA_StMWc"
+        "https://www.youtube.com/watch?v=QNpNlSrMaGk"
       ],
       "task_ids": [
+        "5ae411c5-7429-4f39-a96f-cfbc617ae84e_edit",
         "18e34a60-01cc-4964-b0c3-2f2720a22d66_edit",
         "01592bbc-74bc-40e3-84b2-38e2da8d1aa2_edit",
         "699afc33-f2f0-4062-bc77-ac0e16841ccd_edit",
-        "01f1377c-64be-4a97-a781-38d14538154f_edit",
-        "be64f907-4846-46f2-bc74-2da750265242_edit"
+        "01f1377c-64be-4a97-a781-38d14538154f_edit"
       ]
     },
     "tripleS": {
@@ -1161,28 +1204,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "女团 tripleS 官方英文名称",
       "first_seen": "2026-09-14 09:07:45",
-      "last_seen": "2026-12-11 22:06:18",
-      "occurrences": 51,
+      "last_seen": "2026-12-16 00:06:49",
+      "occurrences": 52,
       "sample_titles": [
+        "261010 트리플에스 김수민 Baby Flower, Bionic Power 직캠 4K60p tripleS fancam",
         "261003 트리플에스 김수민 직캠 Rising, 깨어, Girls Never Die 4K60p 부여 백제 문화제 tripleS fancam",
         "260930 트리플에스 김수민 깨어, Girls Never Die 직캠 충남대학교 축제  tripleS SooMin fancam",
         "261107 트리플에스 유연 tripleS YooYeon - Baby Flower 직캠｜KGMA 2026",
-        "261010 트리플에스 김수민 Love2Love 직캠 4K60p tripleS fancam",
-        "261011 트리플에스 공유빈 깨어, Love2Love 직캠 4K60p tripleS fancam"
+        "261010 트리플에스 김수민 Love2Love 직캠 4K60p tripleS fancam"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=iepwNlkqaPM",
         "https://www.youtube.com/watch?v=Uvddj-PzQXI",
         "https://www.youtube.com/watch?v=_RNz-W1sO44",
         "https://www.youtube.com/watch?v=k9gcA_StMWc",
-        "https://www.youtube.com/watch?v=8vzcp2qXP74",
-        "https://www.youtube.com/watch?v=dFzT3gQewes"
+        "https://www.youtube.com/watch?v=8vzcp2qXP74"
       ],
       "task_ids": [
+        "5ae411c5-7429-4f39-a96f-cfbc617ae84e_edit",
         "18e34a60-01cc-4964-b0c3-2f2720a22d66_edit",
         "699afc33-f2f0-4062-bc77-ac0e16841ccd_edit",
         "be64f907-4846-46f2-bc74-2da750265242_edit",
-        "ec0c082f-902b-426d-a9dc-953e62930442_edit",
-        "c4f5d25b-a1c8-4cc8-8b2d-2a58d8bde7fb_edit"
+        "ec0c082f-902b-426d-a9dc-953e62930442_edit"
       ]
     },
     "민주": {
@@ -1347,28 +1390,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "歌手 崔叡娜（Choi Ye-na）官方汉字正名",
       "first_seen": "2026-09-15 04:00:00",
-      "last_seen": "2026-11-24 21:55:55",
-      "occurrences": 11,
+      "last_seen": "2026-12-15 18:21:49",
+      "occurrences": 12,
       "sample_titles": [
+        "YENA (최예나) '캐치 캐치 + 네모네모' 직캠 @ 서울신학대 축제 | 261027 | 4K60p",
         "최예나 - 서울신학대학교 축제 직캠 YENA Fancam 261027",
         "최예나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 YENA Fancam 261027",
         "261114 최예나 FIESTA, SMILEY, 캐치 캐치 MMA 4K60p YENA fancam",
-        "261108 최예나 YENA - 캐치 캐치 CatchCatch | 아이즈원 세로 직캠 | 2026 KGMA [KPOP FanCam 4K]",
-        "261001 최예나 캐치 캐치, 네모네모 직캠 4K60p 안양대학교 축제 YENA fancam"
+        "261108 최예나 YENA - 캐치 캐치 CatchCatch | 아이즈원 세로 직캠 | 2026 KGMA [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=oTmfaCnrnxs",
         "https://www.youtube.com/watch?v=sb18XmPM7OE",
         "https://www.youtube.com/watch?v=-LqxTtly04Q",
         "https://www.youtube.com/watch?v=MWMtbAKPw50",
-        "https://www.youtube.com/watch?v=U4K9DROpudE",
-        "https://www.youtube.com/watch?v=qpj9iAs5LIU"
+        "https://www.youtube.com/watch?v=U4K9DROpudE"
       ],
       "task_ids": [
+        "7ba24e25-4fc6-4d2c-8cfd-d2076fdccbb5_edit",
         "409bc6eb-664d-4c88-8bf5-8d5fa78031e7_edit",
         "752c35b5-7480-4cc3-adf4-4968988162b6_edit",
         "5d4bd446-5045-4f5d-b86d-aa13dfc9351e_edit",
-        "a3dede74-9136-4510-997a-a2736215b74a_edit",
-        "17b376b1-b893-420c-a96e-ccf55a1030ec_edit"
+        "a3dede74-9136-4510-997a-a2736215b74a_edit"
       ]
     },
     "YENA": {
@@ -1378,28 +1421,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "歌手 崔叡娜（YENA）官方汉字正名",
       "first_seen": "2026-09-15 04:00:00",
-      "last_seen": "2026-11-24 21:55:55",
-      "occurrences": 11,
+      "last_seen": "2026-12-15 18:21:49",
+      "occurrences": 12,
       "sample_titles": [
+        "YENA (최예나) '캐치 캐치 + 네모네모' 직캠 @ 서울신학대 축제 | 261027 | 4K60p",
         "최예나 - 서울신학대학교 축제 직캠 YENA Fancam 261027",
         "최예나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 YENA Fancam 261027",
         "261114 최예나 FIESTA, SMILEY, 캐치 캐치 MMA 4K60p YENA fancam",
-        "261108 최예나 YENA - 캐치 캐치 CatchCatch | 아이즈원 세로 직캠 | 2026 KGMA [KPOP FanCam 4K]",
-        "261001 최예나 캐치 캐치, 네모네모 직캠 4K60p 안양대학교 축제 YENA fancam"
+        "261108 최예나 YENA - 캐치 캐치 CatchCatch | 아이즈원 세로 직캠 | 2026 KGMA [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=oTmfaCnrnxs",
         "https://www.youtube.com/watch?v=sb18XmPM7OE",
         "https://www.youtube.com/watch?v=-LqxTtly04Q",
         "https://www.youtube.com/watch?v=MWMtbAKPw50",
-        "https://www.youtube.com/watch?v=U4K9DROpudE",
-        "https://www.youtube.com/watch?v=qpj9iAs5LIU"
+        "https://www.youtube.com/watch?v=U4K9DROpudE"
       ],
       "task_ids": [
+        "7ba24e25-4fc6-4d2c-8cfd-d2076fdccbb5_edit",
         "409bc6eb-664d-4c88-8bf5-8d5fa78031e7_edit",
         "752c35b5-7480-4cc3-adf4-4968988162b6_edit",
         "5d4bd446-5045-4f5d-b86d-aa13dfc9351e_edit",
-        "a3dede74-9136-4510-997a-a2736215b74a_edit",
-        "17b376b1-b893-420c-a96e-ccf55a1030ec_edit"
+        "a3dede74-9136-4510-997a-a2736215b74a_edit"
       ]
     },
     "이서": {
@@ -1683,28 +1726,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "GLG 女团 H1-KEY 官方英文名称",
       "first_seen": "2026-09-15 15:00:00",
-      "last_seen": "2026-12-09 12:11:51",
-      "occurrences": 39,
+      "last_seen": "2026-12-16 00:37:09",
+      "occurrences": 40,
       "sample_titles": [
+        "261011 H1-KEY(하이키) '건물 사이에 피어난 장미' (휘서 직캠) 포천 시민의 날",
         "261205 하이키 H1-KEY - 건사피장 ROSE BLOSSOM | 리이나 RIINA 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
         "261205 하이키 H1-KEY - 뜨거워지자 Let It Burn | 휘서 HWISEO 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
         "261205 하이키 H1-KEY - 나의 첫사랑에게 To. My First Love | 옐 YEL 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
-        "260930 H1-KEY(하이키) 여름이었다 (옐 직캠) 두원공대 파주캠퍼스",
-        "261018 H1-KEY(하이키) '나의 첫사랑에게' (서이 직캠) 동두천 헬로 DDC 페스티벌"
+        "260930 H1-KEY(하이키) 여름이었다 (옐 직캠) 두원공대 파주캠퍼스"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=8T6-EZgkLEg",
         "https://www.youtube.com/watch?v=fRmjbNLGIWk",
         "https://www.youtube.com/watch?v=XbjZF5J2cTw",
         "https://www.youtube.com/watch?v=JW6HCZlJG48",
-        "https://www.youtube.com/watch?v=EADsXmP20G0",
-        "https://www.youtube.com/watch?v=0e2S-AJLjOQ"
+        "https://www.youtube.com/watch?v=EADsXmP20G0"
       ],
       "task_ids": [
+        "e3263523-21f4-4489-8319-fd34c236afdb_edit",
         "323bd454-96e8-41d1-a8b4-fe33d4b9cc56_edit",
         "cb511e3d-cc32-4e62-af01-f0d9742776ff_edit",
         "fac81fc9-13aa-4d69-ae23-ecd14fd8a5ad_edit",
-        "4c342972-64de-4fb1-90f5-ca746e140f7b_edit",
-        "da9aa0a3-095d-4923-bd76-3d2bbbf77085_edit"
+        "4c342972-64de-4fb1-90f5-ca746e140f7b_edit"
       ]
     },
     "H1-KEY": {
@@ -1835,28 +1878,28 @@
       "audit_timestamp": "2026-11-10 19:16:13",
       "audit_evidence": "B站评论 rpid=318144618257（视频 BV1mJsP6CEpR）补充并经维基百科核实：H1-KEY 成员 휘서(Hwiseo) 本名为 조휘현（官方汉字正名“赵辉贤”）。",
       "first_seen": "2026-09-16 05:00:00",
-      "last_seen": "2026-12-09 12:11:51",
-      "occurrences": 10,
+      "last_seen": "2026-12-16 00:37:09",
+      "occurrences": 11,
       "sample_titles": [
+        "261011 H1-KEY(하이키) '건물 사이에 피어난 장미' (휘서 직캠) 포천 시민의 날",
         "261205 하이키 H1-KEY - 건사피장 ROSE BLOSSOM | 리이나 RIINA 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
         "261205 하이키 H1-KEY - 뜨거워지자 Let It Burn | 휘서 HWISEO 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
         "261205 하이키 H1-KEY - 나의 첫사랑에게 To. My First Love | 옐 YEL 세로 직캠 | 2026 경남콘텐츠페어 폐막식 [KPOP FanCam 4K]",
-        "261002 하이키 H1-KEY - 하트라이트 Heart Light | 서이 SEOI 세로 직캠 | 군산 시간여행축제 [KPOP FanCam 4K]",
-        "261001 하이키 H1-KEY - 나의 첫사랑에게 To. My First Love | 휘서 HWISEO 세로 직캠 | 충북대학교 개신 대동제 축제 [KPOP FanCam 4K]"
+        "261002 하이키 H1-KEY - 하트라이트 Heart Light | 서이 SEOI 세로 직캠 | 군산 시간여행축제 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=8T6-EZgkLEg",
         "https://www.youtube.com/watch?v=fRmjbNLGIWk",
         "https://www.youtube.com/watch?v=XbjZF5J2cTw",
         "https://www.youtube.com/watch?v=JW6HCZlJG48",
-        "https://www.youtube.com/watch?v=jvWiD8QQBQI",
-        "https://www.youtube.com/watch?v=oarhtgSPqLc"
+        "https://www.youtube.com/watch?v=jvWiD8QQBQI"
       ],
       "task_ids": [
+        "e3263523-21f4-4489-8319-fd34c236afdb_edit",
         "323bd454-96e8-41d1-a8b4-fe33d4b9cc56_edit",
         "cb511e3d-cc32-4e62-af01-f0d9742776ff_edit",
         "fac81fc9-13aa-4d69-ae23-ecd14fd8a5ad_edit",
-        "5d598083-171c-454e-823f-dbe66805532d_edit",
-        "3ac1bda7-11a3-4feb-914c-1d5adf6d5097_edit"
+        "5d598083-171c-454e-823f-dbe66805532d_edit"
       ]
     },
     "재이": {
@@ -1897,28 +1940,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "High Up 女团 STAYC 官方英文名称",
       "first_seen": "2026-09-16 10:00:00",
-      "last_seen": "2026-11-23 22:33:59",
-      "occurrences": 16,
+      "last_seen": "2026-12-16 19:06:34",
+      "occurrences": 17,
       "sample_titles": [
+        "261002 STAYC(스테이씨) '2 L0VE' (세은 직캠) 안산대학교 축제",
         "261122 STAYC (스테이씨) 농구관람 직캠 (AUBL 2026-27 연세대학교 VS 상하이교통대) 안산 상록수김연경체육관",
         "스테이씨 재이 ( 멘트 모음 ) 안산대학교 축제 직캠 STAYC Fancam 261002",
         "스테이씨 윤, 재이 ( Bubble ) 안산대학교 축제 직캠 STAYC Fancam 261002",
-        "스테이씨 재이 ( ASAP ) 안산대학교 축제 직캠 STAYC Fancam 261002",
-        "스테이씨 재이 ( 색안경 ) 안산대학교 축제 직캠 STAYC Fancam 261002"
+        "스테이씨 재이 ( ASAP ) 안산대학교 축제 직캠 STAYC Fancam 261002"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=hfnffwtIT7w",
         "https://www.youtube.com/watch?v=IcqehkjDV6o",
         "https://www.youtube.com/watch?v=1GEY7qhyGcI",
         "https://www.youtube.com/watch?v=lutJ_BHpKLo",
-        "https://www.youtube.com/watch?v=bAmjynWjPS8",
-        "https://www.youtube.com/watch?v=Zl1kV8Udea0"
+        "https://www.youtube.com/watch?v=bAmjynWjPS8"
       ],
       "task_ids": [
+        "be8b4f7e-6dc6-42c0-b4ea-5146ce4bdb0d_edit",
         "679681f1-2d4d-449c-afc4-01ff5741a46c_edit",
         "f8f9e0b1-189e-45b3-b677-44ed8dfd3d8b_edit",
         "30d28425-3b69-4426-b96b-d571b10f7a52_edit",
-        "80ec3b0e-abf4-4ea7-a371-67d563f6107c_edit",
-        "08922ebf-3c93-42cc-a43c-d0790974c3a3_edit"
+        "80ec3b0e-abf4-4ea7-a371-67d563f6107c_edit"
       ]
     },
     "STAYC": {
@@ -1928,28 +1971,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "女团 STAYC 官方英文名称",
       "first_seen": "2026-09-16 10:00:00",
-      "last_seen": "2026-11-23 22:33:59",
-      "occurrences": 14,
+      "last_seen": "2026-12-16 19:06:34",
+      "occurrences": 15,
       "sample_titles": [
+        "261002 STAYC(스테이씨) '2 L0VE' (세은 직캠) 안산대학교 축제",
         "261122 STAYC (스테이씨) 농구관람 직캠 (AUBL 2026-27 연세대학교 VS 상하이교통대) 안산 상록수김연경체육관",
         "스테이씨 윤, 재이 ( Bubble ) 안산대학교 축제 직캠 STAYC Fancam 261002",
         "스테이씨 재이 ( ASAP ) 안산대학교 축제 직캠 STAYC Fancam 261002",
-        "스테이씨 재이 ( 색안경 ) 안산대학교 축제 직캠 STAYC Fancam 261002",
-        "스테이씨 재이 ( 2 Love ) 안산대학교 축제 직캠 STAYC Fancam 261002"
+        "스테이씨 재이 ( 색안경 ) 안산대학교 축제 직캠 STAYC Fancam 261002"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=hfnffwtIT7w",
         "https://www.youtube.com/watch?v=IcqehkjDV6o",
         "https://www.youtube.com/watch?v=lutJ_BHpKLo",
         "https://www.youtube.com/watch?v=bAmjynWjPS8",
-        "https://www.youtube.com/watch?v=Zl1kV8Udea0",
-        "https://www.youtube.com/watch?v=1PvDFQLvDBg"
+        "https://www.youtube.com/watch?v=Zl1kV8Udea0"
       ],
       "task_ids": [
+        "be8b4f7e-6dc6-42c0-b4ea-5146ce4bdb0d_edit",
         "679681f1-2d4d-449c-afc4-01ff5741a46c_edit",
         "30d28425-3b69-4426-b96b-d571b10f7a52_edit",
         "80ec3b0e-abf4-4ea7-a371-67d563f6107c_edit",
-        "08922ebf-3c93-42cc-a43c-d0790974c3a3_edit",
-        "b8ec0f17-c597-4b35-b711-2483062efab6_edit"
+        "08922ebf-3c93-42cc-a43c-d0790974c3a3_edit"
       ]
     },
     "옐": {
@@ -2043,28 +2086,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "TOP Media 女团 ODD YOUTH 官方英文名称",
       "first_seen": "2026-09-17 05:00:00",
-      "last_seen": "2026-12-04 21:07:47",
-      "occurrences": 22,
+      "last_seen": "2026-12-14 22:14:59",
+      "occurrences": 23,
       "sample_titles": [
+        "261111 ODD YOUTH (오드유스) 'THAT'S ME' (예음 직캠) 국제대학교 탄현제",
         "오드유스 (ODD YOUTH) 써머 (SUMMER) Babyface (베이비페이스) [4K60P] 260919 인천 청소년 문화대축제 직캠 by ECU",
         "오드유스 써머 ( Babyface + Can't Go Back ) 충남도립대학교 축제 직캠 OddYouth Fancam 261113",
         "261113 오드유스 ODD YOUTH - 해피 Happy | 마야 MYAH 세로 직캠 | 충남도립대학교 청불패 슈퍼콘서트 [KPOP FanCam 8K]",
-        "261113 오드유스 ODD YOUTH - 캔고백 can′t go back | 마야 MYAH 세로 직캠 | 충남도립대학교 청불패 슈퍼콘서트 [KPOP FanCam 8K]",
-        "261001 오드유스 ODD YOUTH - 미스터 Mr. | 마야 MYAH 세로 직캠 | 충북대학교 개신 대동제 축제 [KPOP FanCam 4K]"
+        "261113 오드유스 ODD YOUTH - 캔고백 can′t go back | 마야 MYAH 세로 직캠 | 충남도립대학교 청불패 슈퍼콘서트 [KPOP FanCam 8K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=HX24HW98ew0",
         "https://www.youtube.com/watch?v=CL2zcnhugY8",
         "https://www.youtube.com/watch?v=r6CYEvK1Emg",
         "https://www.youtube.com/watch?v=ThU4srFJBzI",
-        "https://www.youtube.com/watch?v=MFQFFFyqv40",
-        "https://www.youtube.com/watch?v=YB6-JRvi7Iw"
+        "https://www.youtube.com/watch?v=MFQFFFyqv40"
       ],
       "task_ids": [
+        "ce762bd3-a60c-4a72-9901-712b1ed9ac5f_edit",
         "0d705ff2-2818-42ad-8075-333fbfe799bb_edit",
         "f5928682-b5e4-4f4f-8efe-8517040dad3b_edit",
         "fa15ba24-90bb-49bf-9736-9694e484c455_edit",
-        "bde8acb9-6ebc-4c58-9c2f-1611c970029e_edit",
-        "55cb7220-ebfe-4c11-93a2-9d74ef4b761d_edit"
+        "bde8acb9-6ebc-4c58-9c2f-1611c970029e_edit"
       ]
     },
     "ODD YOUTH": {
@@ -2074,28 +2117,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "女团 ODD YOUTH 官方英文名称",
       "first_seen": "2026-09-17 05:00:00",
-      "last_seen": "2026-11-16 20:14:03",
-      "occurrences": 10,
+      "last_seen": "2026-12-16 21:28:01",
+      "occurrences": 12,
       "sample_titles": [
+        "261031 ODD YOUTH (오드유스) 'THAT'S ME' (예음 직캠) 평택해양페스티벌 (해군2함대)",
+        "261111 ODD YOUTH (오드유스) 'THAT'S ME' (예음 직캠) 국제대학교 탄현제",
         "261113 오드유스 ODD YOUTH - 캔고백 can′t go back | 마야 MYAH 세로 직캠 | 충남도립대학교 청불패 슈퍼콘서트 [KPOP FanCam 8K]",
         "오드유스 (ODD YOUTH) 써머 (SUMMER) Can't go back [4K60P] 260919 인천 청소년 문화대축제 직캠 by ECU",
-        "261008 써머 SUMMER 오드유스 ODD YOUTH 'Can't Go Back' 4K 60P 직캠 @청운대 축제 by DaftTaengk",
-        "260919 ODD YOUTH (오드유스) - THAT'S ME (마이카) 직캠 [인천 청소년문화대축제]",
-        "260919 ODD YOUTH (오드유스) - I Like You (써머) 직캠 [인천 청소년문화대축제]"
+        "261008 써머 SUMMER 오드유스 ODD YOUTH 'Can't Go Back' 4K 60P 직캠 @청운대 축제 by DaftTaengk"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=_KZBgA0OrUs",
+        "https://www.youtube.com/watch?v=HX24HW98ew0",
         "https://www.youtube.com/watch?v=MFQFFFyqv40",
         "https://www.youtube.com/watch?v=9Sfa3IZ_fa8",
-        "https://www.youtube.com/watch?v=qgFQG00kxz8",
-        "https://www.youtube.com/watch?v=xtPoEYj8heY",
-        "https://www.youtube.com/watch?v=MUh_Uxv29i8"
+        "https://www.youtube.com/watch?v=qgFQG00kxz8"
       ],
       "task_ids": [
+        "9a899f74-1b51-4133-a409-8d431e61294e_edit",
+        "ce762bd3-a60c-4a72-9901-712b1ed9ac5f_edit",
         "bde8acb9-6ebc-4c58-9c2f-1611c970029e_edit",
         "2090e237-6bed-4308-92ab-605110e98c4d_edit",
-        "3c1621cf-dc7f-48ed-87fd-6833f0ed7464_edit",
-        "30f4b331-8065-4e87-801e-734b744d03ab_edit",
-        "d15c1401-80d4-44bd-bb54-80b59a12aea9_edit"
+        "3c1621cf-dc7f-48ed-87fd-6833f0ed7464_edit"
       ]
     },
     "김수민": {
@@ -2105,28 +2148,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "tripleS S6 成员 金秀珉（Kim SooMin）官方汉字正名",
       "first_seen": "2026-09-17 06:00:00",
-      "last_seen": "2026-12-11 22:06:18",
-      "occurrences": 11,
+      "last_seen": "2026-12-16 00:06:49",
+      "occurrences": 12,
       "sample_titles": [
+        "261010 트리플에스 김수민 Baby Flower, Bionic Power 직캠 4K60p tripleS fancam",
         "261003 트리플에스 김수민 직캠 Rising, 깨어, Girls Never Die 4K60p 부여 백제 문화제 tripleS fancam",
         "260930 트리플에스 김수민 깨어, Girls Never Die 직캠 충남대학교 축제  tripleS SooMin fancam",
         "261003 tripleS(트리플에스) '깨어' (김수민 생일기념 직캠) 부여 백제문화제",
-        "261010 트리플에스 김수민 Love2Love 직캠 4K60p tripleS fancam",
-        "261010 트리플에스 김수민 Hit the Floor 직캠 4K60p tripleS fancam"
+        "261010 트리플에스 김수민 Love2Love 직캠 4K60p tripleS fancam"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=iepwNlkqaPM",
         "https://www.youtube.com/watch?v=Uvddj-PzQXI",
         "https://www.youtube.com/watch?v=_RNz-W1sO44",
         "https://www.youtube.com/watch?v=QNpNlSrMaGk",
-        "https://www.youtube.com/watch?v=8vzcp2qXP74",
-        "https://www.youtube.com/watch?v=PdmgNIxT6jI"
+        "https://www.youtube.com/watch?v=8vzcp2qXP74"
       ],
       "task_ids": [
+        "5ae411c5-7429-4f39-a96f-cfbc617ae84e_edit",
         "18e34a60-01cc-4964-b0c3-2f2720a22d66_edit",
         "699afc33-f2f0-4062-bc77-ac0e16841ccd_edit",
         "01f1377c-64be-4a97-a781-38d14538154f_edit",
-        "ec0c082f-902b-426d-a9dc-953e62930442_edit",
-        "91743562-0a03-4444-9a1d-799f2ab3f883_edit"
+        "ec0c082f-902b-426d-a9dc-953e62930442_edit"
       ]
     },
     "fromis9": {
@@ -2650,28 +2693,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "fromis_9 成员 李彩煐（Lee Chae-young）官方汉字正名",
       "first_seen": "2026-09-19 04:00:00",
-      "last_seen": "2026-12-08 12:19:09",
-      "occurrences": 24,
+      "last_seen": "2026-12-16 12:23:20",
+      "occurrences": 25,
       "sample_titles": [
+        "[8K] 261122 프로미스나인 이채영 WE GO + DM 직캠 [fromis_9 Chaeyoung FANCAM] (Tomorrow Glow In Hong Kong)",
         "[8K] fromis_9(프로미스나인) - Vitamin ME 이채영 fancam (261122 Tomorrow Glow in Hong Kong)",
         "261025 프로미스나인 이채영 Teacher | fromis_9 chaeyoung fancam | TOMORROW GLOW IN TAIPEI",
         "261114-15 fromis_9(프로미스나인) - Rewind x Attitude 이채영 fancam (Tomorrow Glow in Tokyo)",
-        "【4K】261025 TAIPEI  fromis_9 (프로미스나인) [TOMORROW GLOW. ] 콘서트 백지헌 - Teacher  직캠 fancam baek jiheon",
-        "[8K] fromis_9(프로미스나인) - Pocket Treat 이채영 fancam (261025 Tomorrow Glow in Taipei)"
+        "【4K】261025 TAIPEI  fromis_9 (프로미스나인) [TOMORROW GLOW. ] 콘서트 백지헌 - Teacher  직캠 fancam baek jiheon"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=RZt1H1U2C0A",
         "https://www.youtube.com/watch?v=rRacIIohEOQ",
         "https://www.youtube.com/watch?v=oJA2-8MFPD8",
         "https://www.youtube.com/watch?v=NBT71u2Cky4",
-        "https://www.youtube.com/watch?v=ey3clVaQ7j4",
-        "https://www.youtube.com/watch?v=a9opdsbRfwM"
+        "https://www.youtube.com/watch?v=ey3clVaQ7j4"
       ],
       "task_ids": [
+        "2296321f-0e72-4617-ae18-e0b92931c3bb_edit",
         "b65639f1-52e0-4bd1-8d23-7c62a3f8b360_edit",
         "ba7018ca-f988-4ca5-8197-e24d145faf2a_edit",
         "155c7e93-ce5d-4a28-bc53-8115db3036dd_edit",
-        "a4dc8f37-ac3b-4587-be62-e68e9737999f_edit",
-        "98dcc6f6-8d12-41d1-a2f7-b1136e69d1a8_edit"
+        "a4dc8f37-ac3b-4587-be62-e68e9737999f_edit"
       ]
     },
     "김유나": {
@@ -2875,28 +2918,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "Muze Entertainment 女团 RESCENE 官方英文名称",
       "first_seen": "2026-09-19 07:00:00",
-      "last_seen": "2026-12-11 23:40:32",
-      "occurrences": 20,
+      "last_seen": "2026-12-14 20:19:52",
+      "occurrences": 21,
       "sample_titles": [
+        "261010 리센느 RESCENE 'Pretty Girl' 4K 60P 직캠 @대전 동구동락 축제 by DaftTaengk",
         "리센느 (RESCENE) 메이 (MAY) Dejavu (데자부) [4K60P] 261004 제5회 의령리치리치페스티벌 직캠 by ECU",
         "리센느 (RESCENE) 미나미 (MINAMI) Pinball (핀볼) [4K60P] 261004 제5회 의령리치리치페스티벌 직캠 by ECU",
         "리센느 (RESCENE) 원이 (WONI) Pretty Girl (프리티걸) [4K60P] 261004 제5회 의령리치리치페스티벌 직캠 by ECU",
-        "리센느 (RESCENE) 제나 (ZENA) Pretty Girl (프리티걸) [4K60P] 260922 명지대학교 자연캠퍼스 축제 직캠 by ECU",
-        "리센느 (RESCENE) 리브 (LIV) Runaway (런어웨이) [4K60P] 261004 제5회 의령리치리치페스티벌 직캠 by ECU"
+        "리센느 (RESCENE) 제나 (ZENA) Pretty Girl (프리티걸) [4K60P] 260922 명지대학교 자연캠퍼스 축제 직캠 by ECU"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=YSLX1sJaOUU",
         "https://www.youtube.com/watch?v=7HQtrtqPSmQ",
         "https://www.youtube.com/watch?v=pX-RDmocV0c",
         "https://www.youtube.com/watch?v=RFb-6_PubLs",
-        "https://www.youtube.com/watch?v=FNkVxXD3CT8",
-        "https://www.youtube.com/watch?v=7cp7O9Gp5ng"
+        "https://www.youtube.com/watch?v=FNkVxXD3CT8"
       ],
       "task_ids": [
+        "631d202b-9ac5-4548-9ac0-b8b2b1514c0f_edit",
         "bce9fedd-0b89-4623-bff4-91e6213317fc_edit",
         "a201e44e-a9b8-4e0e-967f-fa275a4fd7d8_edit",
         "be32a099-f496-4dbd-a64b-2a768e7d72df_edit",
-        "8ef518db-08de-4a98-95d4-e8c2c17ac1ae_edit",
-        "a479a187-4110-464f-bb1f-18d90a7b2856_edit"
+        "8ef518db-08de-4a98-95d4-e8c2c17ac1ae_edit"
       ]
     },
     "RESCENE": {
@@ -2906,28 +2949,28 @@
       "audit_timestamp": "2026-09-20 14:02:48",
       "audit_evidence": "女团 RESCENE 官方英文名称",
       "first_seen": "2026-09-19 07:00:00",
-      "last_seen": "2026-11-21 01:20:40",
-      "occurrences": 10,
+      "last_seen": "2026-12-14 20:19:52",
+      "occurrences": 11,
       "sample_titles": [
+        "261010 리센느 RESCENE 'Pretty Girl' 4K 60P 직캠 @대전 동구동락 축제 by DaftTaengk",
         "261114 리센느 제나 RESCENE ZENA - With + Deja Vu + LOVE ATTACK 직캠｜2026 MMA",
         "261114 리센느 진경은 With + Deja Vu + LOVE ATTACK 4K60p RESCENE fancam",
         "261107 리센느 백화요란, With 직캠 4K60p KGMA RESCENE fancam",
-        "261103 리센느 RESCENE リセンヌ - 백화요란 Inside Out | 미나미 MINAMI 직캠 | PULSE SHOWCASE 펄스 쇼케이스 [KPOP FanCam 4K]",
-        "리센느 원이 ( Love Attack ) 카카오프렌즈 런 축하공연 직캠 RESCENE Fancam 261010"
+        "261103 리센느 RESCENE リセンヌ - 백화요란 Inside Out | 미나미 MINAMI 직캠 | PULSE SHOWCASE 펄스 쇼케이스 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=YSLX1sJaOUU",
         "https://www.youtube.com/watch?v=q7qH7jtvKD4",
         "https://www.youtube.com/watch?v=ZEMW41uYA0A",
         "https://www.youtube.com/watch?v=-DqigW59dlA",
-        "https://www.youtube.com/watch?v=62ilVVHqvDI",
-        "https://www.youtube.com/watch?v=TH3SOmL73Vs"
+        "https://www.youtube.com/watch?v=62ilVVHqvDI"
       ],
       "task_ids": [
+        "631d202b-9ac5-4548-9ac0-b8b2b1514c0f_edit",
         "c39d7402-8fe5-434b-ba45-08757a738f88_edit",
         "d59e4bee-43dc-40ae-86aa-5a49c73a6a42_edit",
         "e6b234ce-a077-4ff8-9f11-1a6837c96cbb_edit",
-        "9dff1595-de2e-4148-8aed-c485c9f86f73_edit",
-        "8e2dfb92-d846-4f08-8870-921c1991bb6a_edit"
+        "9dff1595-de2e-4148-8aed-c485c9f86f73_edit"
       ]
     },
     "키야": {
@@ -3641,28 +3684,28 @@
       "audit_timestamp": "2026-09-26 00:12:56",
       "audit_evidence": "HITGS 中国籍成员 吕柯薇（비비/VV，Lǚ Kē Wēi）官方汉字正名与艺名",
       "first_seen": "2026-09-20 18:06:40",
-      "last_seen": "2026-12-05 12:12:25",
-      "occurrences": 6,
+      "last_seen": "2026-12-17 18:07:48",
+      "occurrences": 8,
       "sample_titles": [
+        "261216 힛지스 HITGS - BRB | 비비 BIBI 세로 직캠 | 2026 화천군 수능힐링 콘서트 [KPOP FanCam 4K]",
+        "261121 힛지스 HITGS - I’m in Love | 양서진 SEOJIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 힛지스 HITGS - PAGE 앵콜 | 조혜린 HYERIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]",
-        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]",
-        "261029 힛지스 HITGS - 카리스마 CHARIZZMA | 서진 SEOJIN 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]",
-        "261029 힛지스 HITGS - 걸리버 Gulliver! | 비비 BIBI 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]"
+        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=cswI0alftm0",
+        "https://www.youtube.com/watch?v=jAu7JGeevfY",
         "https://www.youtube.com/watch?v=vQ0U-UykEuo",
         "https://www.youtube.com/watch?v=6T7N_yq41gw",
-        "https://www.youtube.com/watch?v=qbWbas3bpIE",
-        "https://www.youtube.com/watch?v=owzFGVVLES8",
-        "https://www.youtube.com/watch?v=nveg1Xmszg0"
+        "https://www.youtube.com/watch?v=qbWbas3bpIE"
       ],
       "task_ids": [
+        "bd8b9797-5e07-417b-8540-4de9dad2ac01_edit",
+        "3ed15f02-e59b-4dfe-ab66-33cfa70cf53e_edit",
         "a4f0d246-abef-4fc4-85d7-850f55344507_edit",
         "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit",
-        "f784c906-3479-49f9-a76e-69376ec72b60_edit",
-        "5280832d-2ef8-44e4-b667-817a05766409_edit",
-        "4f9110b2-c672-4260-984d-26d76ac7feb4_edit"
+        "f784c906-3479-49f9-a76e-69376ec72b60_edit"
       ]
     },
     "서진": {
@@ -3672,28 +3715,28 @@
       "audit_timestamp": "2026-09-26 00:12:56",
       "audit_evidence": "HITGS 队长 杨书赈（양서진，Yang Seo-jin，漢字：楊書賑）官方汉字正名",
       "first_seen": "2026-09-20 18:06:40",
-      "last_seen": "2026-12-05 12:12:25",
-      "occurrences": 5,
+      "last_seen": "2026-12-14 18:16:04",
+      "occurrences": 6,
       "sample_titles": [
+        "261121 힛지스 HITGS - I’m in Love | 양서진 SEOJIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 힛지스 HITGS - PAGE 앵콜 | 조혜린 HYERIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]",
         "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]",
-        "261029 힛지스 HITGS - 카리스마 CHARIZZMA | 서진 SEOJIN 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]",
-        "260916 힛지스 HITGS - 걸리버 Gulliver! | 가로 직캠 | HITGS 스페셜 팬 사인회 [KPOP FanCam 8K]"
+        "261029 힛지스 HITGS - 카리스마 CHARIZZMA | 서진 SEOJIN 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=jAu7JGeevfY",
         "https://www.youtube.com/watch?v=vQ0U-UykEuo",
         "https://www.youtube.com/watch?v=6T7N_yq41gw",
         "https://www.youtube.com/watch?v=qbWbas3bpIE",
-        "https://www.youtube.com/watch?v=owzFGVVLES8",
-        "https://www.youtube.com/watch?v=wzUJtudvBE8"
+        "https://www.youtube.com/watch?v=owzFGVVLES8"
       ],
       "task_ids": [
+        "3ed15f02-e59b-4dfe-ab66-33cfa70cf53e_edit",
         "a4f0d246-abef-4fc4-85d7-850f55344507_edit",
         "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit",
         "f784c906-3479-49f9-a76e-69376ec72b60_edit",
-        "5280832d-2ef8-44e4-b667-817a05766409_edit",
-        "05b85a3a-3275-4331-9589-3481a231ee4b_edit"
+        "5280832d-2ef8-44e4-b667-817a05766409_edit"
       ]
     },
     "서희": {
@@ -3703,59 +3746,59 @@
       "audit_timestamp": "2026-09-26 00:12:56",
       "audit_evidence": "HITGS 成员 崔栖喜（최서희，Choi Seo-hee，漢字：崔栖喜）官方汉字正名",
       "first_seen": "2026-09-20 18:06:40",
-      "last_seen": "2026-12-05 12:12:25",
-      "occurrences": 8,
+      "last_seen": "2026-12-14 18:16:04",
+      "occurrences": 9,
       "sample_titles": [
+        "261121 힛지스 HITGS - I’m in Love | 양서진 SEOJIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 힛지스 HITGS - PAGE 앵콜 | 조혜린 HYERIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 HITGS 'Gulliver!' (서희 직캠) 힛지스 팬콘서트 PAGE 2 : Growing Up",
         "261121 HITGS 'FIESTA' (서희 직캠) 힛지스 팬콘서트 PAGE 2 : Growing Up",
-        "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]",
-        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]"
+        "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=jAu7JGeevfY",
         "https://www.youtube.com/watch?v=vQ0U-UykEuo",
         "https://www.youtube.com/watch?v=eZHM0EGmuhs",
         "https://www.youtube.com/watch?v=peTOBNPsEPA",
-        "https://www.youtube.com/watch?v=6T7N_yq41gw",
-        "https://www.youtube.com/watch?v=qbWbas3bpIE"
+        "https://www.youtube.com/watch?v=6T7N_yq41gw"
       ],
       "task_ids": [
+        "3ed15f02-e59b-4dfe-ab66-33cfa70cf53e_edit",
         "a4f0d246-abef-4fc4-85d7-850f55344507_edit",
         "ae60074a-0b57-4026-b598-052892e6fcc1_edit",
         "e7d40533-de6c-4ec5-b272-cd38f1ea3233_edit",
-        "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit",
-        "f784c906-3479-49f9-a76e-69376ec72b60_edit"
+        "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit"
       ]
     },
     "혜린": {
-      "standard_name": "赵暳潾",
+      "standard_name": "赵暳潾（HITGS）/ 徐慧潾（EXID）",
       "manual_verified": true,
       "audit_status": "verified",
-      "audit_timestamp": "2026-09-26 00:12:56",
-      "audit_evidence": "HITGS 成员 赵暳潾（조혜린，Cho Hye-rin，漢字：趙暳潾）官方汉字正名",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：HITGS 成员 혜린（조혜린）官方汉字正名为「赵暳潾」，EXID 成员 혜린（서혜린）官方汉字正名为「徐慧潾」，单名词条补充跨团消歧义并新增组合+人名及全名词条。",
       "first_seen": "2026-09-20 18:06:40",
-      "last_seen": "2026-12-05 12:12:25",
-      "occurrences": 7,
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 8,
       "sample_titles": [
+        "261121 힛지스 HITGS - I’m in Love | 양서진 SEOJIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 힛지스 HITGS - PAGE 앵콜 | 조혜린 HYERIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 HITGS 'BRB' (혜린 직캠) 힛지스 팬콘서트 PAGE 2 : Growing Up",
         "261029 힛지스 HITGS - 사워패치 SOURPATCH | 혜린 HYERIN 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]",
-        "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]",
-        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]"
+        "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=jAu7JGeevfY",
         "https://www.youtube.com/watch?v=vQ0U-UykEuo",
         "https://www.youtube.com/watch?v=cBYqEymZfPg",
         "https://www.youtube.com/watch?v=h-s9VpRYxSY",
-        "https://www.youtube.com/watch?v=6T7N_yq41gw",
-        "https://www.youtube.com/watch?v=qbWbas3bpIE"
+        "https://www.youtube.com/watch?v=6T7N_yq41gw"
       ],
       "task_ids": [
+        "3ed15f02-e59b-4dfe-ab66-33cfa70cf53e_edit",
         "a4f0d246-abef-4fc4-85d7-850f55344507_edit",
         "87c06f7d-5dcf-48bc-984f-f8935abb5337_edit",
         "97a58685-9e6d-4b66-a50e-de8c60612903_edit",
-        "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit",
-        "f784c906-3479-49f9-a76e-69376ec72b60_edit"
+        "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit"
       ]
     },
     "이유": {
@@ -3765,28 +3808,28 @@
       "audit_timestamp": "2026-09-26 00:12:56",
       "audit_evidence": "HITGS 成员 李晏（이안，Lee Ahn，艺名 이유/伊悠/Iyoo）官方汉字正名",
       "first_seen": "2026-09-20 18:06:40",
-      "last_seen": "2026-12-05 12:12:25",
-      "occurrences": 6,
+      "last_seen": "2026-12-14 18:16:04",
+      "occurrences": 7,
       "sample_titles": [
+        "261121 힛지스 HITGS - I’m in Love | 양서진 SEOJIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261121 힛지스 HITGS - PAGE 앵콜 | 조혜린 HYERIN 직캠 | HITGS FAN CONCERT 2부 [KPOP FanCam 4K]",
         "261029 힛지스 HITGS - 해피 HAPPY | 이유 IYOO 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]",
         "261031 힛지스 HITGS - 해피 HAPPY | 혜린 HYERIN 7K Opengate 가로 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 8K]",
-        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]",
-        "261029 힛지스 HITGS - 카리스마 CHARIZZMA | 서진 SEOJIN 세로 직캠 | 한국농수산대학교 한농제 축제 [KPOP FanCam 4K]"
+        "261031 힛지스 HITGS - 걸리버 Gulliver! | 서희 SEOHEE 7K Opengate 세로 크롭 직캠 | 안동 코리아 그랜드 페스티벌 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=jAu7JGeevfY",
         "https://www.youtube.com/watch?v=vQ0U-UykEuo",
         "https://www.youtube.com/watch?v=YR96Ut7M7lA",
         "https://www.youtube.com/watch?v=6T7N_yq41gw",
-        "https://www.youtube.com/watch?v=qbWbas3bpIE",
-        "https://www.youtube.com/watch?v=owzFGVVLES8"
+        "https://www.youtube.com/watch?v=qbWbas3bpIE"
       ],
       "task_ids": [
+        "3ed15f02-e59b-4dfe-ab66-33cfa70cf53e_edit",
         "a4f0d246-abef-4fc4-85d7-850f55344507_edit",
         "6c1d5f1c-3c8c-456e-8130-530f1b9ca8ae_edit",
         "f9e13c59-6792-4aa2-a0c5-0921a8fc28b5_edit",
-        "f784c906-3479-49f9-a76e-69376ec72b60_edit",
-        "5280832d-2ef8-44e4-b667-817a05766409_edit"
+        "f784c906-3479-49f9-a76e-69376ec72b60_edit"
       ]
     },
     "류인 LIUYIN": {
@@ -4571,28 +4614,28 @@
       "audit_timestamp": "2026-11-10 19:16:13",
       "audit_evidence": "B站评论 rpid=318967848480（视频 BV1vEa36rEWH）指出“ifeye的队长主Rap Kasia李佳衍”。经 NamuWiki 核实：ifeye 队长 카시아(Kasia) 本名为 이가연，汉字正名为“李佳衍”。",
       "first_seen": "2026-09-28 13:19:29",
-      "last_seen": "2026-11-13 19:24:58",
-      "occurrences": 8,
+      "last_seen": "2026-12-15 20:31:34",
+      "occurrences": 9,
       "sample_titles": [
+        "ifeye (이프아이) 카시아 'Impurities' 직캠 @ 서울 콘서트 | 260919 | 4K60p",
         "261024 ifeye (이프아이) ‘NERDY’ (카시아 직캠) 코엑스 밀레니엄광장 버스킹",
         "이프아이 카시아 ( BUBBLE UP + say moo! ) Coex On Statge 공연 직캠 ifeye Fancam 261024",
         "이프아이 카시아 ( 멘트 모음 ) Coex On Statge 공연 직캠 ifeye Fancam 261024",
-        "이프아이 카시아 ( round and round + friend like me ) Coex On Statge 공연 직캠 ifeye Fancam 261024",
-        "이프아이 카시아 ( IRL + r u ok? ) Coex On Statge 공연 직캠 ifeye Fancam 261024"
+        "이프아이 카시아 ( round and round + friend like me ) Coex On Statge 공연 직캠 ifeye Fancam 261024"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=cwZowqHG5Vo",
         "https://www.youtube.com/watch?v=9kbO0m1k5yA",
         "https://www.youtube.com/watch?v=2zAxThU-AhE",
         "https://www.youtube.com/watch?v=gAyajDwii1k",
-        "https://www.youtube.com/watch?v=vhLU9WW6XeI",
-        "https://www.youtube.com/watch?v=sL_zScHJdoc"
+        "https://www.youtube.com/watch?v=vhLU9WW6XeI"
       ],
       "task_ids": [
+        "0413be1c-8cb0-42a0-9dbd-cf8eba2923cc_edit",
         "7ddc86fe-94df-4eb3-aadd-f9c18b776fc4_edit",
         "a8264f7f-15dc-427e-9e19-aee2f14dd349_edit",
         "b8d71496-83de-449b-a90e-6aeb92f30f68_edit",
-        "4f9a9d38-19e6-47c6-a98c-330995d1fd9d_edit",
-        "d2548956-ae61-408f-81df-9379aa454295_edit"
+        "4f9a9d38-19e6-47c6-a98c-330995d1fd9d_edit"
       ]
     },
     "ifeye": {
@@ -4602,28 +4645,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "女团 ifeye 官方英文名称",
       "first_seen": "2026-09-28 13:19:29",
-      "last_seen": "2026-11-21 02:45:14",
-      "occurrences": 11,
+      "last_seen": "2026-12-15 20:31:34",
+      "occurrences": 12,
       "sample_titles": [
+        "ifeye (이프아이) 카시아 'Impurities' 직캠 @ 서울 콘서트 | 260919 | 4K60p",
         "261024 ifeye (이프아이) 'say moo!' (미유 직캠) 코엑스 밀레니엄광장 버스킹",
         "261024 ifeye (이프아이) ‘NERDY’ (카시아 직캠) 코엑스 밀레니엄광장 버스킹",
         "261024 ifeye (이프아이) ‘r u ok?’ (태린 직캠) 코엑스 밀레니엄광장 버스킹",
-        "이프아이 카시아 ( BUBBLE UP + say moo! ) Coex On Statge 공연 직캠 ifeye Fancam 261024",
-        "이프아이 카시아 ( 멘트 모음 ) Coex On Statge 공연 직캠 ifeye Fancam 261024"
+        "이프아이 카시아 ( BUBBLE UP + say moo! ) Coex On Statge 공연 직캠 ifeye Fancam 261024"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=cwZowqHG5Vo",
         "https://www.youtube.com/watch?v=LyLbgu5pPL0",
         "https://www.youtube.com/watch?v=9kbO0m1k5yA",
         "https://www.youtube.com/watch?v=6QkGLePKaLc",
-        "https://www.youtube.com/watch?v=2zAxThU-AhE",
-        "https://www.youtube.com/watch?v=gAyajDwii1k"
+        "https://www.youtube.com/watch?v=2zAxThU-AhE"
       ],
       "task_ids": [
+        "0413be1c-8cb0-42a0-9dbd-cf8eba2923cc_edit",
         "42d0662c-b0e8-4efb-a4b6-2f2ed5689fcc_edit",
         "7ddc86fe-94df-4eb3-aadd-f9c18b776fc4_edit",
         "0c0d5c05-c92e-4e52-96bc-c6a47224c05d_edit",
-        "a8264f7f-15dc-427e-9e19-aee2f14dd349_edit",
-        "b8d71496-83de-449b-a90e-6aeb92f30f68_edit"
+        "a8264f7f-15dc-427e-9e19-aee2f14dd349_edit"
       ]
     },
     "엄지원": {
@@ -4686,28 +4729,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "S2 Entertainment 女团 KISS OF LIFE 官方英文名称",
       "first_seen": "2026-09-29 12:04:59",
-      "last_seen": "2026-11-23 00:43:05",
-      "occurrences": 18,
+      "last_seen": "2026-12-12 00:26:21",
+      "occurrences": 19,
       "sample_titles": [
+        "키스오브라이프 쥴리 ( Sticky + SWEAT ) 연성대학교 축제 직캠 KissOfLife Fancam 261015",
         "261108 키스 오브 라이프 쥴리 KISS OF LIFE JULIE - WHAT! + SWEAT 직캠｜2026 KGMA",
         "일라잇 지원 ELA8TE Lips Hips Kiss 키스오브라이프 프로미스나인 하얀그리움 261115 홍대직캠",
         "261108 키스오브라이프 키오프 KISS OF LIFE - WHAT! + SWEAT | 가로 직캠 | 2026 KGMA [KPOP FanCam 8K]",
-        "261106 KISS OF LIFE (키스오브라이프) 'Sticky' (벨 직캠) 국회 입법박람회",
-        "261106 키스오브라이프 KISS OF LIFE 'SWEAT' 4K 60P 직캠 @국회입법박람회 by DaftTaengk"
+        "261106 KISS OF LIFE (키스오브라이프) 'Sticky' (벨 직캠) 국회 입법박람회"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=RikdIXVPSi0",
         "https://www.youtube.com/watch?v=tYuz8F9SEDg",
         "https://www.youtube.com/watch?v=YgolVi1ZjQo",
         "https://www.youtube.com/watch?v=IdixPNUrTUQ",
-        "https://www.youtube.com/watch?v=-keT0r8Z4Qk",
-        "https://www.youtube.com/watch?v=bnjCwbcqDMA"
+        "https://www.youtube.com/watch?v=-keT0r8Z4Qk"
       ],
       "task_ids": [
+        "d503e371-5120-4d43-aa34-813eebb3df46_edit",
         "78379fed-3583-4687-ba7c-18cd29a2d188_edit",
         "b249c4c0-bc22-401e-b878-4f44d7f4b3e9_edit",
         "a5114d87-da4c-4006-81a3-0944d1f000cd_edit",
-        "138dec35-def5-43d4-993f-e13c13fa5936_edit",
-        "7f8ed6b4-2d0f-4bd3-be2d-8993c0ae10d2_edit"
+        "138dec35-def5-43d4-993f-e13c13fa5936_edit"
       ]
     },
     "나띠": {
@@ -4748,28 +4791,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "S2 Entertainment 女团 KISS OF LIFE 队长 JULIE（쥴리）官方英文艺名",
       "first_seen": "2026-09-29 12:04:59",
-      "last_seen": "2026-11-23 00:43:05",
-      "occurrences": 7,
+      "last_seen": "2026-12-12 00:26:21",
+      "occurrences": 8,
       "sample_titles": [
+        "키스오브라이프 쥴리 ( Sticky + SWEAT ) 연성대학교 축제 직캠 KissOfLife Fancam 261015",
         "261108 키스 오브 라이프 쥴리 KISS OF LIFE JULIE - WHAT! + SWEAT 직캠｜2026 KGMA",
         "261108 키스오브라이프 키오프 KISS OF LIFE - WHAT! + SWEAT | 가로 직캠 | 2026 KGMA [KPOP FanCam 8K]",
         "261015 KISS OF LIFE (키스오브라이프) 'SWEAT' (쥴리 직캠) 연성대학교 축제",
-        "키스오브라이프 쥴리 ( Who is she + Igloo ) 연성대학교 축제 직캠 KissOfLife Fancam 261015",
-        "261001 KISS OF LIFE 키스오브라이프 쥴리 나띠 - Sticky 스티키 & SWEAT 스웻 (한양대 축제) 직캠 fancam by zam"
+        "키스오브라이프 쥴리 ( Who is she + Igloo ) 연성대학교 축제 직캠 KissOfLife Fancam 261015"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=RikdIXVPSi0",
         "https://www.youtube.com/watch?v=tYuz8F9SEDg",
         "https://www.youtube.com/watch?v=IdixPNUrTUQ",
         "https://www.youtube.com/watch?v=hkW32AJHWGY",
-        "https://www.youtube.com/watch?v=HVD6bFQIuQM",
-        "https://www.youtube.com/watch?v=ZvEu_XXHhXk"
+        "https://www.youtube.com/watch?v=HVD6bFQIuQM"
       ],
       "task_ids": [
+        "d503e371-5120-4d43-aa34-813eebb3df46_edit",
         "78379fed-3583-4687-ba7c-18cd29a2d188_edit",
         "a5114d87-da4c-4006-81a3-0944d1f000cd_edit",
         "89400a6c-0914-4e17-8f68-348ae367372c_edit",
-        "c8597ba6-f908-4943-a864-65252e53fba8_edit",
-        "b2cd73c3-deea-4a52-b501-b459eeb9782c_edit"
+        "c8597ba6-f908-4943-a864-65252e53fba8_edit"
       ]
     },
     "벨": {
@@ -5749,28 +5792,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "SSQ Entertainment 女团 WOOAH 官方英文名称",
       "first_seen": "2026-10-05 14:07:26",
-      "last_seen": "2026-12-10 20:40:44",
-      "occurrences": 10,
+      "last_seen": "2026-12-18 21:30:21",
+      "occurrences": 13,
       "sample_titles": [
+        "우아 나나 ( 멘트 모음 ) 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "우아 나나 ( BLUSH + 롤러코스터 ) - 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "261216 WOOAH(우아) 'Rollercoaster' (나나 직캠) 애프터 수능 힐링 콘서트 in 화천",
         "261027 WOOAH 우아 민서 - Rollercoaster 롤러코스터 (서울신학대 축제) 직캠 fancam by zam",
-        "우아 나나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261027 WOOAH 우아 나나 - BLUSH 블러쉬 (서울신학대 축제) 직캠 fancam by zam",
-        "우아 나나 - 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261017 WOOAH(우아) ‘VOODOO DOLL’ (우연 직캠) 천안 빵빵데이 개막식 축하공연"
+        "우아 나나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 WOOAH Fancam 261027"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=1Xik-7IlDoQ",
+        "https://www.youtube.com/watch?v=Dtzdxo2tzoc",
+        "https://www.youtube.com/watch?v=RwBKJMhLGww",
         "https://www.youtube.com/watch?v=rqIhAhQZU1g",
-        "https://www.youtube.com/watch?v=sAtu2onvmi0",
-        "https://www.youtube.com/watch?v=zsmgja0ySAE",
-        "https://www.youtube.com/watch?v=jlOSmekrkm8",
-        "https://www.youtube.com/watch?v=WWnk_L9WlKs"
+        "https://www.youtube.com/watch?v=sAtu2onvmi0"
       ],
       "task_ids": [
+        "9d718948-bcc7-46b9-b496-388f28c469d2_edit",
+        "7a62a41b-96db-4519-956b-b2dc9716b7d7_edit",
+        "f7257bca-6221-42e9-8d59-8ed19c229125_edit",
         "bdbb36eb-7c97-4b0d-9d17-f332731ae78d_edit",
-        "069affa4-0126-424d-8b4a-4e7761360122_edit",
-        "cd912a61-8ea0-4d46-a3c9-1fa6da0b84b1_edit",
-        "6c1a022e-8dde-4142-89ff-c50c592fc985_edit",
-        "a80551a6-ef4d-4c7f-99cf-95acd43efc08_edit"
+        "069affa4-0126-424d-8b4a-4e7761360122_edit"
       ]
     },
     "국카스텐": {
@@ -5868,28 +5911,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "SSQ Entertainment 女团 WOOAH 官方英文名称",
       "first_seen": "2026-10-06 14:05:31",
-      "last_seen": "2026-12-10 20:40:44",
-      "occurrences": 14,
+      "last_seen": "2026-12-18 21:30:21",
+      "occurrences": 20,
       "sample_titles": [
-        "261027 WOOAH 우아 민서 - Rollercoaster 롤러코스터 (서울신학대 축제) 직캠 fancam by zam",
-        "우아 나나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261027 WOOAH 우아 나나 - BLUSH 블러쉬 (서울신학대 축제) 직캠 fancam by zam",
-        "우아 나나 - 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261017 WOOAH(우아) ‘VOODOO DOLL’ (우연 직캠) 천안 빵빵데이 개막식 축하공연"
+        "우아 나나 ( 멘트 모음 ) 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "우아 나나 ( BLUSH + 롤러코스터 ) - 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "261216 우아 나나 - 별 따러 가자  4K 직캠 @화천 애프터수능 힐링콘서트",
+        "261216 우아 나나 - BLUSH 4K 직캠 @화천 애프터수능 힐링콘서트",
+        "261216 우아 나나 - Rollercoaster 4K 직캠 @화천 애프터수능 힐링콘서트"
       ],
       "sample_urls": [
-        "https://www.youtube.com/watch?v=rqIhAhQZU1g",
-        "https://www.youtube.com/watch?v=sAtu2onvmi0",
-        "https://www.youtube.com/watch?v=zsmgja0ySAE",
-        "https://www.youtube.com/watch?v=jlOSmekrkm8",
-        "https://www.youtube.com/watch?v=WWnk_L9WlKs"
+        "https://www.youtube.com/watch?v=1Xik-7IlDoQ",
+        "https://www.youtube.com/watch?v=Dtzdxo2tzoc",
+        "https://www.youtube.com/watch?v=K1Y6BYHVhzo",
+        "https://www.youtube.com/watch?v=3jeOApXxsLM",
+        "https://www.youtube.com/watch?v=yGe-OjNEM9c"
       ],
       "task_ids": [
-        "bdbb36eb-7c97-4b0d-9d17-f332731ae78d_edit",
-        "069affa4-0126-424d-8b4a-4e7761360122_edit",
-        "cd912a61-8ea0-4d46-a3c9-1fa6da0b84b1_edit",
-        "6c1a022e-8dde-4142-89ff-c50c592fc985_edit",
-        "a80551a6-ef4d-4c7f-99cf-95acd43efc08_edit"
+        "9d718948-bcc7-46b9-b496-388f28c469d2_edit",
+        "7a62a41b-96db-4519-956b-b2dc9716b7d7_edit",
+        "6e19d386-6ac4-4288-847e-bbf21c9c3e04_edit",
+        "6f7d6f30-fed7-4993-9932-7b3e538b6b27_edit",
+        "a5001040-db6e-4b19-a7b2-51eee7cbe07a_edit"
       ]
     },
     "CHAEYOUNG": {
@@ -6243,28 +6286,28 @@
       "audit_timestamp": "2026-10-10 00:21:32",
       "audit_evidence": "SSQ Entertainment 女团 WOOAH 队长 NANA（나나，本名权娜延 Kwon Na-yeon）官方英文艺名，修正纯音译“娜娜”",
       "first_seen": "2026-10-08 22:38:14",
-      "last_seen": "2026-11-25 01:10:05",
-      "occurrences": 9,
+      "last_seen": "2026-12-18 21:30:21",
+      "occurrences": 15,
       "sample_titles": [
-        "우아 나나 ( 멘트 모음 ) 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261027 WOOAH 우아 나나 - BLUSH 블러쉬 (서울신학대 축제) 직캠 fancam by zam",
-        "우아 나나 - 서울신학대학교 축제 직캠 WOOAH Fancam 261027",
-        "261017 WOOAH(우아) 'Rollercoaster' (나나 직캠) 천안 빵빵데이 개막식 축하공연",
-        "261017 우아 나나 Full Ver. 4K 직캠 @천안빵빵데이"
+        "우아 나나 ( 멘트 모음 ) 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "우아 나나 ( BLUSH + 롤러코스터 ) - 수능 힐링 콘서트 직캠 WOOAH Fancam 261216",
+        "261216 우아 나나 - 별 따러 가자  4K 직캠 @화천 애프터수능 힐링콘서트",
+        "261216 우아 나나 - BLUSH 4K 직캠 @화천 애프터수능 힐링콘서트",
+        "261216 우아 나나 - Rollercoaster 4K 직캠 @화천 애프터수능 힐링콘서트"
       ],
       "sample_urls": [
-        "https://www.youtube.com/watch?v=sAtu2onvmi0",
-        "https://www.youtube.com/watch?v=zsmgja0ySAE",
-        "https://www.youtube.com/watch?v=jlOSmekrkm8",
-        "https://www.youtube.com/watch?v=1bF6zBAgF8Y",
-        "https://www.youtube.com/watch?v=5ZpC7Ush3I8"
+        "https://www.youtube.com/watch?v=1Xik-7IlDoQ",
+        "https://www.youtube.com/watch?v=Dtzdxo2tzoc",
+        "https://www.youtube.com/watch?v=K1Y6BYHVhzo",
+        "https://www.youtube.com/watch?v=3jeOApXxsLM",
+        "https://www.youtube.com/watch?v=yGe-OjNEM9c"
       ],
       "task_ids": [
-        "069affa4-0126-424d-8b4a-4e7761360122_edit",
-        "cd912a61-8ea0-4d46-a3c9-1fa6da0b84b1_edit",
-        "6c1a022e-8dde-4142-89ff-c50c592fc985_edit",
-        "60f76d6f-047b-497b-8ec4-87b51a3806ae_edit",
-        "a7704894-9be6-4b74-b56e-41a91b3f3251_edit"
+        "9d718948-bcc7-46b9-b496-388f28c469d2_edit",
+        "7a62a41b-96db-4519-956b-b2dc9716b7d7_edit",
+        "6e19d386-6ac4-4288-847e-bbf21c9c3e04_edit",
+        "6f7d6f30-fed7-4993-9932-7b3e538b6b27_edit",
+        "a5001040-db6e-4b19-a7b2-51eee7cbe07a_edit"
       ]
     },
     "NAHYUN": {
@@ -6555,21 +6598,24 @@
       "audit_timestamp": "2026-11-09 10:24:45",
       "audit_evidence": "Modhaus 女团 tripleS 成员 金秀珉（编号 S6，Kim SooMin）官方汉字正名",
       "first_seen": "2026-10-12 17:01:25",
-      "last_seen": "2026-12-08 23:47:41",
-      "occurrences": 4,
+      "last_seen": "2026-12-16 00:06:49",
+      "occurrences": 5,
       "sample_titles": [
+        "261010 트리플에스 김수민 Baby Flower, Bionic Power 직캠 4K60p tripleS fancam",
         "260930 트리플에스 김수민 깨어, Girls Never Die 직캠 충남대학교 축제  tripleS SooMin fancam",
         "261010 트리플에스 김수민 Love2Love 직캠 4K60p tripleS fancam",
         "261010 트리플에스 김수민 Hit the Floor 직캠 4K60p tripleS fancam",
         "261010 트리플에스 김수민 Sad Girls Schemin', Diablo, 깨어 직캠 4K60p tripleS fancam"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=iepwNlkqaPM",
         "https://www.youtube.com/watch?v=_RNz-W1sO44",
         "https://www.youtube.com/watch?v=8vzcp2qXP74",
         "https://www.youtube.com/watch?v=PdmgNIxT6jI",
         "https://www.youtube.com/watch?v=gOcjx_bRRec"
       ],
       "task_ids": [
+        "5ae411c5-7429-4f39-a96f-cfbc617ae84e_edit",
         "699afc33-f2f0-4062-bc77-ac0e16841ccd_edit",
         "ec0c082f-902b-426d-a9dc-953e62930442_edit",
         "91743562-0a03-4444-9a1d-799f2ab3f883_edit",
@@ -6822,28 +6868,28 @@
       "audit_timestamp": "2026-11-09 10:24:45",
       "audit_evidence": "DAN-A Entertainment 女团 DIVA-X 队长 HAYAN（하얀，朴하얀 Park Ha-yan）官方英文艺名，修正韩文原名",
       "first_seen": "2026-10-16 20:18:05",
-      "last_seen": "2026-12-09 00:21:41",
-      "occurrences": 5,
+      "last_seen": "2026-12-15 21:42:50",
+      "occurrences": 6,
       "sample_titles": [
+        "261009 | 디바엑스 Diva-X |  하얀 HAYAN 세로 직캠 | DIVA | 2026 글로벌 인플루언서 엑스포 | 4K60P",
         "260720 | 8K60P |  디바엑스 Diva-X | 하얀 HAYAN 세로 직캠 | Out of Control  | 신곡 평가회",
         "일라잇 지원 ELA8TE Lips Hips Kiss 키스오브라이프 프로미스나인 하얀그리움 261115 홍대직캠",
         "261026 디바엑스 DIVA-X - 워터 바틀 Waterbottle 컴백 | 채원 CHAEWON 세로 직캠 | water bottle 컴백 쇼케이스 [KPOP FanCam 4K]",
-        "261026 디바엑스 DIVA-X - 워터 바틀 Waterbottle 컴백 | 하얀 HAYAN 세로 직캠 | Water bottle 컴백 쇼케이스 [KPOP FanCam 4K]",
-        "260720 | 8K60P |  디바엑스 Diva-X |  리노 RINO I 세로 직캠 | Out of Control  | 신곡 평가회"
+        "261026 디바엑스 DIVA-X - 워터 바틀 Waterbottle 컴백 | 하얀 HAYAN 세로 직캠 | Water bottle 컴백 쇼케이스 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=8_Y6As7w8WM",
         "https://www.youtube.com/watch?v=li4ObHqVKPE",
         "https://www.youtube.com/watch?v=YgolVi1ZjQo",
         "https://www.youtube.com/watch?v=io_2DL_cPOU",
-        "https://www.youtube.com/watch?v=vLR_KWwogY4",
-        "https://www.youtube.com/watch?v=xuwY_7VUkmo"
+        "https://www.youtube.com/watch?v=vLR_KWwogY4"
       ],
       "task_ids": [
+        "374534b5-d122-4a53-bf3b-14d1853e14b9_edit",
         "a7ebd078-fa1e-49aa-90d5-d28915d58c7c_edit",
         "b249c4c0-bc22-401e-b878-4f44d7f4b3e9_edit",
         "ca799dac-4428-4b40-9c60-8057be738c7c_edit",
-        "b659655e-2abd-488f-ac71-1489a68777f3_edit",
-        "0f3159ca-ed80-4f8c-b82e-ca4d9e626db0_edit"
+        "b659655e-2abd-488f-ac71-1489a68777f3_edit"
       ]
     },
     "유리": {
@@ -7012,15 +7058,18 @@
       "audit_timestamp": "2026-11-09 10:24:45",
       "audit_evidence": "P NATION 旗下女子组合 Baby DONT Cry 官方英文名称",
       "first_seen": "2026-10-17 22:57:52",
-      "last_seen": "2026-11-09 10:24:45",
-      "occurrences": 1,
+      "last_seen": "2026-12-15 12:15:58",
+      "occurrences": 2,
       "sample_titles": [
+        "Baby DONT Cry 베이비돈크라이 | 이현 Yihyun 세로 직캠 | F Girl | 경기기후콘서트 잇츠라이브 | 251018 | 8K60P",
         "251017 | Baby DONT Cry 베이비돈크라이 | 베니 Beni 세로 직캠 | F Girl | 인제군장병한마음문화체육 | 4K60P"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=VRBT9ZEw61w",
         "https://www.youtube.com/watch?v=29fXBXQDvnM"
       ],
       "task_ids": [
+        "7b31160a-a79f-43d6-ac7b-aeb8f86fd5b8_edit",
         "52801be4-2a88-4d05-9339-c388daa6fa0f_edit"
       ]
     },
@@ -7125,25 +7174,28 @@
       ]
     },
     "메이": {
-      "standard_name": "MEI（寺田萌衣）",
+      "standard_name": "MEI（寺田萌衣，SAY MY NAME）/ MAY（李睿彬，RESCENE）",
       "manual_verified": true,
       "audit_status": "verified",
-      "audit_timestamp": "2026-11-09 10:24:45",
-      "audit_evidence": "iNKODE 女团 SAY MY NAME 日本籍成员 MEI（메이，寺田萌衣 Terada Mei）官方本名与艺名",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "B站评论审计（视频 BV1unCozME9P，评论 rpid=323148907697、322942866161 提及“小莓”）发现 RESCENE 成员 메이 (MAY) 命中了原单名词条「MEI（寺田萌衣）」。经维基百科核实：SAY MY NAME 成员 메이 为日本籍成员 MEI（寺田萌衣），RESCENE 成员 메이 为韩国籍成员 MAY（本名 이예빈，官方汉字「李睿彬」），现补充跨团消歧义并新增组合+人名及全名词条。",
       "first_seen": "2026-10-19 23:13:06",
-      "last_seen": "2026-12-11 23:40:32",
-      "occurrences": 3,
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 4,
       "sample_titles": [
+        "261125 SAY MY NAME (세이마이네임) 'ShaLala' (메이 직캠) 구미시 고3 청소년 문화축제",
         "리센느 (RESCENE) 메이 (MAY) Dejavu (데자부) [4K60P] 261004 제5회 의령리치리치페스티벌 직캠 by ECU",
         "[보정재업] 261103 리센느 RESCENE リセンヌ - 드래곤 Dragon | 리브 LIV 세로 직캠 | PULSE SHOWCASE 펄스 쇼케이스 [KPOP FanCam 4K]",
         "세이마이네임 메이 ( 미공개 신곡  꾸꾸꾸 ) 2026 SAY MY NAME 2nd Anniversary Fan Concert 직캠 Fancma 261017"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=33M_y6wdDuI",
         "https://www.youtube.com/watch?v=7HQtrtqPSmQ",
         "https://www.youtube.com/watch?v=udmvP9-95cI",
         "https://www.youtube.com/watch?v=4rZfISAtPns"
       ],
       "task_ids": [
+        "e1ff3371-42ec-47b5-891b-f0e5d43177a6_edit",
         "bce9fedd-0b89-4623-bff4-91e6213317fc_edit",
         "43366efe-1425-4e41-b398-d8e5dab199ef_edit",
         "c576963e-3208-4ea0-8fa4-ab183316f127_edit"
@@ -7156,15 +7208,18 @@
       "audit_timestamp": "2026-11-09 10:24:45",
       "audit_evidence": "iNKODE 女团 SAY MY NAME 官方英文名称",
       "first_seen": "2026-10-19 23:13:06",
-      "last_seen": "2026-11-09 10:24:45",
-      "occurrences": 1,
+      "last_seen": "2026-12-16 20:25:27",
+      "occurrences": 2,
       "sample_titles": [
+        "261125 SAY MY NAME (세이마이네임) 'ShaLala' (메이 직캠) 구미시 고3 청소년 문화축제",
         "세이마이네임 메이 ( 미공개 신곡  꾸꾸꾸 ) 2026 SAY MY NAME 2nd Anniversary Fan Concert 직캠 Fancma 261017"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=33M_y6wdDuI",
         "https://www.youtube.com/watch?v=4rZfISAtPns"
       ],
       "task_ids": [
+        "e1ff3371-42ec-47b5-891b-f0e5d43177a6_edit",
         "c576963e-3208-4ea0-8fa4-ab183316f127_edit"
       ]
     },
@@ -7499,21 +7554,24 @@
       "audit_timestamp": "2026-11-09 10:24:45",
       "audit_evidence": "BPM 女团 VIVIZ / GFRIEND 成员 银河（Eunha，本名丁恩妃 Jung Eun-bi）官方艺名汉字正名，修正韩英并列冗余",
       "first_seen": "2026-11-02 23:42:02",
-      "last_seen": "2026-12-04 23:22:58",
-      "occurrences": 4,
+      "last_seen": "2026-12-15 22:14:36",
+      "occurrences": 5,
       "sample_titles": [
+        "261104 은하 EUNHA - Love Love Love 직캠｜강동대학교 축제",
         "261104 은하 EUNHA - Shhh! 직캠｜강동대학교 축제",
         "261104 비비지 VIVIZ - 힙노타이즈 Hypnotize | 은하 EUNHA 세로 직캠 | 강동대학교 축제 만개 [KPOP FanCam 4K]",
         "261104 비비지 VIVIZ - 매니악 MANIAC | 은하 EUNHA 세로 직캠 | 강동대학교 축제 만개 [KPOP FanCam 4K]",
         "261101 은하 EUNHA - BOP BOP! 직캠｜굽네 ROAD FC 079"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=2JyWqZ2uegk",
         "https://www.youtube.com/watch?v=qkSePHKkebI",
         "https://www.youtube.com/watch?v=K3VEdxu-2zI",
         "https://www.youtube.com/watch?v=CH-U_1l3Fmw",
         "https://www.youtube.com/watch?v=HosbJ1n2kTM"
       ],
       "task_ids": [
+        "47dbfeb3-d75c-472f-ab02-8a57a5d4e784_edit",
         "55c0a671-1280-413d-b586-89a46336fdbf_edit",
         "9adde5e0-0973-4c2e-ab74-0f85246b6469_edit",
         "b896d672-ee41-4a06-880b-31af81fd106a_edit",
@@ -8252,15 +8310,21 @@
       "audit_timestamp": "2026-11-10 19:16:13",
       "audit_evidence": "韩国女团 DIVA-X（디바엑스）官方团名。",
       "first_seen": "2026-11-10 19:16:13",
-      "last_seen": "2026-12-09 00:21:41",
-      "occurrences": 1,
+      "last_seen": "2026-12-17 12:06:17",
+      "occurrences": 3,
       "sample_titles": [
+        "261026 디바엑스 DIVA-X - かわいいだけじゃだめですか? HOLIDAY | 채원 CHAEWON 세로 직캠 | 컴백 쇼케이스 [KPOP FanCam 4K]",
+        "261009 | 디바엑스 Diva-X |  하얀 HAYAN 세로 직캠 | DIVA | 2026 글로벌 인플루언서 엑스포 | 4K60P",
         "260720 | 8K60P |  디바엑스 Diva-X | 하얀 HAYAN 세로 직캠 | Out of Control  | 신곡 평가회"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=MzRPu9iJue8",
+        "https://www.youtube.com/watch?v=8_Y6As7w8WM",
         "https://www.youtube.com/watch?v=li4ObHqVKPE"
       ],
       "task_ids": [
+        "6a4afcea-c089-4f08-a80d-e919d2db63b4_edit",
+        "374534b5-d122-4a53-bf3b-14d1853e14b9_edit",
         "a7ebd078-fa1e-49aa-90d5-d28915d58c7c_edit"
       ]
     },
@@ -8289,7 +8353,17 @@
       "audit_timestamp": "2026-11-28 00:03:41",
       "audit_evidence": "B站评论 rpid=324947481248（视频 BV1SvWt6xEuC，纠正“ITZY李裕那”）纠错。经维基百科核实：ITZY（있지）成员 유나(신유나) 官方汉字正名为“申有娜”。",
       "first_seen": "2026-11-10 19:16:13",
-      "last_seen": "2026-11-28 00:03:41"
+      "last_seen": "2026-12-15 00:33:57",
+      "occurrences": 1,
+      "sample_titles": [
+        "261108 있지 유나 ITZY YUNA - Motto + THAT'S A NO NO 직캠｜2026 KGMA"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=YZ0_u2SmJYc"
+      ],
+      "task_ids": [
+        "e2f27755-6c17-4091-ac90-514444b5ba25_edit"
+      ]
     },
     "ITZY YUNA": {
       "standard_name": "申有娜",
@@ -8645,7 +8719,17 @@
       "audit_timestamp": "2026-11-10 19:16:13",
       "audit_evidence": "经维基百科核实：STAYC 成员 세은(Seeun，本名 윤세은) 官方汉字正名为“尹势银”。",
       "first_seen": "2026-11-10 19:16:13",
-      "last_seen": "2026-11-10 19:16:13"
+      "last_seen": "2026-12-16 19:06:34",
+      "occurrences": 1,
+      "sample_titles": [
+        "261002 STAYC(스테이씨) '2 L0VE' (세은 직캠) 안산대학교 축제"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=hfnffwtIT7w"
+      ],
+      "task_ids": [
+        "be8b4f7e-6dc6-42c0-b4ea-5146ce4bdb0d_edit"
+      ]
     },
     "윤세은": {
       "standard_name": "尹势银",
@@ -10316,15 +10400,18 @@
       "audit_timestamp": "2026-11-28 00:03:41",
       "audit_evidence": "经维基百科及 NamuWiki 核实：HITGS 成员 최서희（Choi Seo-hee / SEOHEE）汉字正名为“崔棲喜”（简体规范写法“崔栖喜”），与已认证词条 서희 一致（样本 YouTube: VqsXLxgvAE8）。",
       "first_seen": "2026-11-23 18:09:53",
-      "last_seen": "2026-11-28 00:03:41",
-      "occurrences": 1,
+      "last_seen": "2026-12-18 12:22:52",
+      "occurrences": 2,
       "sample_titles": [
+        "261216 힛지스 HITGS - 사워패치 SOURPATCH | 최서희 SEOHEE 세로 직캠 | 2026 화천군 수능힐링 콘서트 [KPOP FanCam 8K]",
         "261121 힛지스 HITGS - BRB | 최서희 SEOHEE 직캠 | HITGS FAN CONCERT [PAGE 2 : Growing Up] 1부 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=pb9x4dF8FtU",
         "https://www.youtube.com/watch?v=VqsXLxgvAE8"
       ],
       "task_ids": [
+        "27f58283-a902-4851-b748-877942684c74_edit",
         "e9b84f1e-86b2-456e-94cb-e158417a6a2f_edit"
       ]
     },
@@ -10335,15 +10422,18 @@
       "audit_timestamp": "2026-11-28 00:03:41",
       "audit_evidence": "经维基百科及 NamuWiki 核实：HITGS 成员 SEOHEE（최서희 / Choi Seo-hee）汉字正名为“崔棲喜”（简体规范写法“崔栖喜”）（样本 YouTube: VqsXLxgvAE8）。",
       "first_seen": "2026-11-23 18:09:53",
-      "last_seen": "2026-11-28 00:03:41",
-      "occurrences": 1,
+      "last_seen": "2026-12-18 12:22:52",
+      "occurrences": 2,
       "sample_titles": [
+        "261216 힛지스 HITGS - 사워패치 SOURPATCH | 최서희 SEOHEE 세로 직캠 | 2026 화천군 수능힐링 콘서트 [KPOP FanCam 8K]",
         "261121 힛지스 HITGS - BRB | 최서희 SEOHEE 직캠 | HITGS FAN CONCERT [PAGE 2 : Growing Up] 1부 [KPOP FanCam 4K]"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=pb9x4dF8FtU",
         "https://www.youtube.com/watch?v=VqsXLxgvAE8"
       ],
       "task_ids": [
+        "27f58283-a902-4851-b748-877942684c74_edit",
         "e9b84f1e-86b2-456e-94cb-e158417a6a2f_edit"
       ]
     },
@@ -10373,19 +10463,22 @@
       "audit_timestamp": "2026-11-28 00:03:41",
       "audit_evidence": "经中文维基百科核实：fromis_9 成员 이나경（Lee Na-gyung / Nagyung）官方汉字正名为“李娜炅”（注：tripleS 金拏炅官方英文拼写为 Nakyoung）（样本 YouTube: f9bld0F6_lo）。",
       "first_seen": "2026-11-23 20:18:38",
-      "last_seen": "2026-12-08 22:21:46",
-      "occurrences": 3,
+      "last_seen": "2026-12-14 19:16:53",
+      "occurrences": 4,
       "sample_titles": [
+        "261002 프로미스나인 fromis_9 이나경   : WE GO 직캠 @ 명지전문대 축제 | Plumia2",
         "261122 프로미스나인 이나경 'Rewind & Attitude' fromis_9 Nagyung fancam [TOMORROW GLOW.] in Hong Kong",
         "261122 fromis_9 Nagyung Fancam 'Vitamin ME + WE GO + DM' / 프로미스나인 나경 직캠",
         "261122 fromis_9 Nagyung Fancam 'LIKE YOU BETTER + Supersonic + Rewind' / 프로미스나인 나경 직캠"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=xoGQZF50BNU",
         "https://www.youtube.com/watch?v=jmTMXmcUEG4",
         "https://www.youtube.com/watch?v=xGt4LnU8rNI",
         "https://www.youtube.com/watch?v=f9bld0F6_lo"
       ],
       "task_ids": [
+        "308727b9-173d-4257-b5ca-e7179c97f498_edit",
         "1418224b-434c-4255-ac45-7148020b90b8_edit",
         "14adbfb2-fbeb-4657-b8e8-135da64a8e6b_edit",
         "a4e059f8-f6c3-4be8-bdad-8f410c224470_edit"
@@ -10417,7 +10510,17 @@
       "audit_timestamp": "2026-11-28 00:03:41",
       "audit_evidence": "经维基百科及 NamuWiki 核实：RESCENE 成员 제나 官方英文艺名为 ZENA（样本 YouTube: q7qH7jtvKD4）。",
       "first_seen": "2026-11-28 00:03:41",
-      "last_seen": "2026-11-28 00:03:41"
+      "last_seen": "2026-12-15 19:08:33",
+      "occurrences": 1,
+      "sample_titles": [
+        "261004 리센느 제나 - Pretty Girl 4K 직캠 @의령 리치리치페스티벌"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=ysWy43gzXBs"
+      ],
+      "task_ids": [
+        "5e77bbde-26a0-41f4-9609-4912f6cc9850_edit"
+      ]
     },
     "RESCENE ZENA": {
       "standard_name": "ZENA",
@@ -11358,15 +11461,18 @@
       "audit_timestamp": "2026-12-12 00:03:35",
       "audit_evidence": "经维基百科及 NamuWiki 核实：韩国混声双人组 디에이드 (The Ade) 主唱 안다은，姓氏汉字为「安」，「다은」为纯韩文固有词，中文标准译名为「安多恩」（样本 YouTube: w__wO3yyKFA）。",
       "first_seen": "2026-12-07 21:08:36",
-      "last_seen": "2026-12-12 00:03:35",
-      "occurrences": 1,
+      "last_seen": "2026-12-14 21:14:25",
+      "occurrences": 2,
       "sample_titles": [
+        "디에이드 안다은 - 그대를 사랑하는 10가지 이유 + 닮은거래요 (The Ade) 직캠 | 전국 카페 투어 서울 • 261206",
         "디에이드 안다은 '알았더라면 + 너를 담다 + My Wonderland' (The Ade) 직캠 | 전국 카페 투어 서울 • 261206"
       ],
       "sample_urls": [
+        "https://www.youtube.com/watch?v=Fm8nXLBP48s",
         "https://www.youtube.com/watch?v=w__wO3yyKFA"
       ],
       "task_ids": [
+        "d4dee8eb-a89a-4860-93fb-b589e5513f85_edit",
         "faf8ca29-2b3b-4bca-9380-10528058e832_edit"
       ]
     },
@@ -11606,7 +11712,17 @@
       "audit_timestamp": "2026-12-12 00:03:35",
       "audit_evidence": "经韩文维基百科及 NamuWiki 核实：韩国混声双人乐队 디에이드 官方英文名称为 The Ade（亦作 The ADE）。",
       "first_seen": "2026-12-12 00:03:35",
-      "last_seen": "2026-12-12 00:03:35"
+      "last_seen": "2026-12-14 21:14:25",
+      "occurrences": 1,
+      "sample_titles": [
+        "디에이드 안다은 - 그대를 사랑하는 10가지 이유 + 닮은거래요 (The Ade) 직캠 | 전국 카페 투어 서울 • 261206"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=Fm8nXLBP48s"
+      ],
+      "task_ids": [
+        "d4dee8eb-a89a-4860-93fb-b589e5513f85_edit"
+      ]
     },
     "The Ade": {
       "standard_name": "The Ade",
@@ -11805,6 +11921,476 @@
       "audit_evidence": "经 Lean Branding 官方资料、维基百科及 NamuWiki 核实：KIIRAS 成员 하린 官方英文艺名为 Harin，组合+人名消歧义词条。",
       "first_seen": "2026-12-12 00:03:35",
       "last_seen": "2026-12-12 00:03:35"
+    },
+    "예음": {
+      "standard_name": "Yeeum（郑睿音）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：TOP Media 女团 ODD YOUTH 成员 예음（Ye Eum / Yeeum）本名为 정예음（Jung Yeeum），「예음」为固有词无官方汉字，中文维基百科通用音译本名为「郑睿音」（样本 YouTube: _KZBgA0OrUs）。",
+      "first_seen": "2026-12-14 22:14:59",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 2,
+      "sample_titles": [
+        "261031 ODD YOUTH (오드유스) 'THAT'S ME' (예음 직캠) 평택해양페스티벌 (해군2함대)",
+        "261111 ODD YOUTH (오드유스) 'THAT'S ME' (예음 직캠) 국제대학교 탄현제"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=_KZBgA0OrUs",
+        "https://www.youtube.com/watch?v=HX24HW98ew0"
+      ],
+      "task_ids": [
+        "9a899f74-1b51-4133-a409-8d431e61294e_edit",
+        "ce762bd3-a60c-4a72-9901-712b1ed9ac5f_edit"
+      ]
+    },
+    "박지현": {
+      "standard_name": "朴智贤",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经韩国维基百科及 NamuWiki 核实：Trot 男歌手 박지현（《Mr. Trot 2》亚军，代表作《녹아버려요》）官方汉字正名为「朴智賢」（简体「朴智贤」），与同名女演员朴智贤中文标准译名一致（样本 YouTube: 8fQ2TuKLpMQ）。",
+      "first_seen": "2026-12-14 23:43:26",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "박지현 (녹아버려요 + 트롯 메들리 + 눈물의 부르스) 직캠 | 양천가족 거리축제 • 261025"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=8fQ2TuKLpMQ"
+      ],
+      "task_ids": [
+        "b53fa849-acae-4f1e-bdad-7dbf2ecab8f3_edit"
+      ]
+    },
+    "이현 Yihyun": {
+      "standard_name": "Yihyun（曹彝晛）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中韩维基百科及 NamuWiki 核实：P NATION 女团 Baby DONT Cry 队长兼主唱 이현 官方英文艺名为 Yihyun，汉字本名为「曺彝晛」（中文媒体与 B 站通用作「曹彝晛」）（样本 YouTube: VRBT9ZEw61w）。",
+      "first_seen": "2026-12-15 12:15:58",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "Baby DONT Cry 베이비돈크라이 | 이현 Yihyun 세로 직캠 | F Girl | 경기기후콘서트 잇츠라이브 | 251018 | 8K60P"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=VRBT9ZEw61w"
+      ],
+      "task_ids": [
+        "7b31160a-a79f-43d6-ac7b-aeb8f86fd5b8_edit"
+      ]
+    },
+    "Chaeyoung": {
+      "standard_name": "李彩煐（fromis_9）/ 孙彩瑛（TWICE）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：fromis_9 成员 이채영（李彩煐）与 TWICE 成员 손채영（孙彩瑛）共用单名 Chaeyoung，与已有 CHAEYOUNG/chaeyoung 词条保持一致并补充跨团消歧义标注（样本 YouTube: RZt1H1U2C0A）。",
+      "first_seen": "2026-12-16 12:23:20",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "[8K] 261122 프로미스나인 이채영 WE GO + DM 직캠 [fromis_9 Chaeyoung FANCAM] (Tomorrow Glow In Hong Kong)"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=RZt1H1U2C0A"
+      ],
+      "task_ids": [
+        "2296321f-0e72-4617-ae18-e0b92931c3bb_edit"
+      ]
+    },
+    "욘서": {
+      "standard_name": "Yonseo",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经 NamuWiki 及 SOOP 官方资料核实：SOOP 直播主兼「쥐동아리」「수니그룹」成员 욘서（本名 권연서 Kwon Yeon-Seo，无公开官方汉字名）常用英文艺名为 Yonseo（样本 YouTube: K1I0saKnzCE）。",
+      "first_seen": "2026-12-16 18:11:49",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "261128 욘서 - 시절인연 (of 이찬원) 직캠 [쥐동아리 홍대 버스킹]"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=K1I0saKnzCE"
+      ],
+      "task_ids": [
+        "44dc07cf-7537-42b8-8f66-b97f14727298_edit"
+      ]
+    },
+    "이찬원": {
+      "standard_name": "李灿元",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中韩维基百科及 NamuWiki 核实：Trot 男歌手 이찬원（《Mr. Trot》第3名）官方汉字正名为「李燦元」（简体「李灿元」）（样本 YouTube: K1I0saKnzCE）。",
+      "first_seen": "2026-12-16 18:11:49",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "261128 욘서 - 시절인연 (of 이찬원) 직캠 [쥐동아리 홍대 버스킹]"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=K1I0saKnzCE"
+      ],
+      "task_ids": [
+        "44dc07cf-7537-42b8-8f66-b97f14727298_edit"
+      ]
+    },
+    "채원 CHAEWON": {
+      "standard_name": "朴彩媛",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经 NamuWiki 及已有 B 站评论 rpid=322484153552 核实：DIVA-X（디바엑스）成员 채원 CHAEWON 本名汉字正名为「朴彩媛」（样本 YouTube: MzRPu9iJue8）。",
+      "first_seen": "2026-12-17 12:06:17",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "261026 디바엑스 DIVA-X - かわいいだけじゃだめですか? HOLIDAY | 채원 CHAEWON 세로 직캠 | 컴백 쇼케이스 [KPOP FanCam 4K]"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=MzRPu9iJue8"
+      ],
+      "task_ids": [
+        "6a4afcea-c089-4f08-a80d-e919d2db63b4_edit"
+      ]
+    },
+    "조혜린 HYERIN": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科及 NamuWiki 核实：HITGS（힛지스）成员 조혜린 HYERIN 官方汉字正名为「趙暳潾」（简体「赵暳潾」）（样本 YouTube: YEolbhxq1sE）。",
+      "first_seen": "2026-12-18 18:10:35",
+      "last_seen": "2026-12-19 00:04:31",
+      "occurrences": 1,
+      "sample_titles": [
+        "261216 힛지스 HITGS - BRB | 조혜린 HYERIN 세로 직캠 | 2026 화천군 수능힐링 콘서트 [KPOP FanCam 8K]"
+      ],
+      "sample_urls": [
+        "https://www.youtube.com/watch?v=YEolbhxq1sE"
+      ],
+      "task_ids": [
+        "34865e23-876b-4c1e-80ee-35224e8208c5_edit"
+      ]
+    },
+    "정예음": {
+      "standard_name": "郑睿音",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：ODD YOUTH 成员 예음 本名 정예음 中文维基百科通用译名为「郑睿音」（样本 YouTube: _KZBgA0OrUs）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "오드유스 예음": {
+      "standard_name": "Yeeum（郑睿音）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：ODD YOUTH（오드유스）成员 예음 艺名为 Yeeum / Ye Eum，中文通用译名「郑睿音」，新增组合+人名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "ODD YOUTH 예음": {
+      "standard_name": "Yeeum（郑睿音）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：ODD YOUTH 成员 예음 艺名为 Yeeum / Ye Eum，中文通用译名「郑睿音」，新增组合+人名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "ODD YOUTH Yeeum": {
+      "standard_name": "Yeeum（郑睿音）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：ODD YOUTH 成员 Yeeum（정예음）中文通用译名「郑睿音」，新增组合+人名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "ODD YOUTH Ye Eum": {
+      "standard_name": "Yeeum（郑睿音）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：ODD YOUTH 成员 Ye Eum（정예음）中文通用译名「郑睿音」，新增组合+人名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "이현": {
+      "standard_name": "Yihyun（曹彝晛，Baby DONT Cry）/ 李贤（8eight）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：Baby DONT Cry 成员 이현（Yihyun，本名曹彝晛）与 8eight/HOMME 成员 이현（李賢，简体「李贤」）共用单名，补充跨团消歧义并新增组合+人名及全名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "조이현": {
+      "standard_name": "曹彝晛（Baby DONT Cry）/ 赵怡贤（演员）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科及 NamuWiki 核实：Baby DONT Cry 成员 조이현（曺彝晛/曹彝晛）与韩国女演员 조이현（赵怡贤）韩文全名同形，补充跨艺人消歧义。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "Baby DONT Cry 이현": {
+      "standard_name": "Yihyun（曹彝晛）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：Baby DONT Cry 成员 이현 官方艺名为 Yihyun、本名曹彝晛，组合+人名消歧义词条（样本 YouTube: VRBT9ZEw61w）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "Baby DONT Cry Yihyun": {
+      "standard_name": "Yihyun（曹彝晛）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：Baby DONT Cry 成员 Yihyun 本名曹彝晛，组合+人名消歧义词条（样本 YouTube: VRBT9ZEw61w）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "베이비돈크라이 이현": {
+      "standard_name": "Yihyun（曹彝晛）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：Baby DONT Cry（베이비돈크라이）成员 이현 官方艺名为 Yihyun、本名曹彝晛，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "베이비돈크라이 조이현": {
+      "standard_name": "曹彝晛",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科及 NamuWiki 核实：Baby DONT Cry（베이비돈크라이）成员 조이현 汉字正名为「曺彝晛」（通用简体「曹彝晛」），组合+全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "에이트 이현": {
+      "standard_name": "李贤",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经韩国维基百科核实：8eight（에이트）成员 이현 官方汉字正名为「李賢」（简体「李贤」），组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "디바엑스 박채원": {
+      "standard_name": "朴彩媛",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经 NamuWiki 核实：DIVA-X（디바엑스）成员 박채원 官方汉字正名为「朴彩媛」，补充组合+全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "DIVA-X 채원": {
+      "standard_name": "朴彩媛",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经 NamuWiki 核实：DIVA-X 成员 채원 官方汉字正名为「朴彩媛」，补充组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "조혜린": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科及 NamuWiki 核实：HITGS 成员 조혜린 官方汉字正名为「赵暳潾」（样本 YouTube: YEolbhxq1sE）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "HITGS 조혜린": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：HITGS 成员 조혜린 官方汉字正名为「赵暳潾」，组合+全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "HITGS 혜린": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：HITGS 成员 혜린 官方汉字正名为「赵暳潾」，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "HITGS HYERIN": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：HITGS 成员 HYERIN（조혜린）官方汉字正名为「赵暳潾」，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "힛지스 조혜린": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：HITGS（힛지스）成员 조혜린 官方汉字正名为「赵暳潾」，组合+全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "힛지스 혜린": {
+      "standard_name": "赵暳潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：HITGS（힛지스）成员 혜린 官方汉字正名为「赵暳潾」，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "서혜린": {
+      "standard_name": "徐慧潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：EXID 成员 서혜린 官方汉字正名为「徐慧潾」，韩文全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "EXID 혜린": {
+      "standard_name": "徐慧潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：EXID 成员 혜린（서혜린）官方汉字正名为「徐慧潾」，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "EXID 서혜린": {
+      "standard_name": "徐慧潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：EXID 成员 서혜린 官方汉字正名为「徐慧潾」，组合+全名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "이엑스아이디 혜린": {
+      "standard_name": "徐慧潾",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：EXID（이엑스아이디）成员 혜린 官方汉字正名为「徐慧潾」，组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "리센느 메이": {
+      "standard_name": "MAY（李睿彬）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "B站评论（视频 BV1unCozME9P，rpid=323148907697、322942866161）复核并经维基百科核实：RESCENE（리센느）成员 메이 官方艺名为 MAY，本名 이예빈（李睿彬），新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "RESCENE 메이": {
+      "standard_name": "MAY（李睿彬）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "B站评论（视频 BV1unCozME9P）复核并经维基百科核实：RESCENE 成员 메이 官方艺名为 MAY，本名李睿彬，新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "RESCENE MAY": {
+      "standard_name": "MAY（李睿彬）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "B站评论（视频 BV1unCozME9P）复核并经维基百科核实：RESCENE 成员 MAY 本名为李睿彬，新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "RESCENE May": {
+      "standard_name": "MAY（李睿彬）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科核实：RESCENE 成员 May（MAY）本名为李睿彬，新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "리센느 MAY": {
+      "standard_name": "MAY（李睿彬）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经维基百科核实：RESCENE（리센느）成员 MAY 本名为李睿彬，新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "이예빈": {
+      "standard_name": "李睿彬",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：RESCENE 成员 MAY（메이）本名 이예빈 官方汉字正名为「李睿彬」（视频 BV1unCozME9P 关联排查）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "세이마이네임 메이": {
+      "standard_name": "MEI（寺田萌衣）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：SAY MY NAME（세이마이네임）日本籍成员 메이 官方艺名为 MEI、本名寺田萌衣，新增组合+人名消歧义词条（关联视频 BV1xMmDzdERP）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "SAY MY NAME 메이": {
+      "standard_name": "MEI（寺田萌衣）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：SAY MY NAME 成员 메이 官方艺名为 MEI、本名寺田萌衣，新增组合+人名消歧义词条（关联视频 BV1xMmDzdERP）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "SAY MY NAME MEI": {
+      "standard_name": "MEI（寺田萌衣）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：SAY MY NAME 成员 MEI 本名寺田萌衣，新增组合+人名消歧义词条（关联视频 BV1xMmDzdERP）。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "세이마이네임 MEI": {
+      "standard_name": "MEI（寺田萌衣）",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：SAY MY NAME（세이마이네임）成员 MEI 本名寺田萌衣，新增组合+人名消歧义词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
+    },
+    "테라다 메이": {
+      "standard_name": "寺田萌衣",
+      "manual_verified": true,
+      "audit_status": "verified",
+      "audit_timestamp": "2026-12-19 00:04:31",
+      "audit_evidence": "经中文维基百科核实：SAY MY NAME 成员 MEI 本名 寺田萌衣（테라다 메이）韩文全名词条。",
+      "first_seen": "2026-12-19 00:04:31",
+      "last_seen": "2026-12-19 00:04:31"
     }
   },
   "audited_comment_rpids": [
@@ -14534,7 +15120,9 @@
     322904367280,
     322908231264,
     322918011856,
+    322942866161,
     322950834016,
+    322955844417,
     322963438336,
     322963480576,
     323003228240,
@@ -14544,26 +15132,43 @@
     323051844672,
     323057594416,
     323059364000,
+    323066066769,
     323099315296,
     323102489440,
     323102911680,
     323110216032,
+    323134696897,
     323137010880,
+    323142505809,
+    323148907697,
+    323149134465,
+    323157163249,
+    323170421137,
     323196287392,
     323197898064,
     323266966544,
     323276712752,
     323276788000,
     323286244192,
+    323292686577,
     323305033328,
     323332629440,
     323333183632,
+    323338843729,
     323350482336,
+    323360107329,
     323373234448,
+    323395510433,
+    323406654977,
     323424488688,
+    323452761025,
     323463894112,
     323484579200,
+    323488114753,
+    323488214577,
     323516042592,
+    323562928081,
+    323566544017,
     323592036224,
     323597677184,
     323619062224,
@@ -14683,7 +15288,26 @@
     326666469936,
     326679692048,
     326728964384,
-    326736212000
+    326736212000,
+    326788650224,
+    326839356480,
+    326841764816,
+    326842247168,
+    326854345472,
+    326933102208,
+    326933240560,
+    326979865872,
+    326981135824,
+    326999327232,
+    327086540864,
+    327139351472,
+    327179804976,
+    327179973136,
+    327239889760,
+    327260161664,
+    327279251584,
+    327299929264,
+    327390746080
   ],
-  "last_comment_audit_timestamp": "2026-12-12 00:07:01"
+  "last_comment_audit_timestamp": "2026-12-19 00:08:15"
 }
